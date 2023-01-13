@@ -1,0 +1,29 @@
+body:
+  automaticExpirationTime: '2026-12-02T08:47:09.202552482Z'
+  components:
+  - limits:
+      hostLimitMax: 925
+      hostLimitMin: 350
+    powerCapLimits:
+    - currentValue: 0
+      maximumValue: 925
+      minimumValue: 350
+      name: Node Power Limit
+    xname: x1000c0s2b1n1
+  taskCounts:
+    failed: 0
+    in-progress: 0
+    new: 0
+    succeeded: 1
+    total: 1
+    un-supported: 0
+  taskCreateTime: '2026-12-01T08:47:09.202552432Z'
+  taskID: a74c9eb8-662a-4a18-af03-184c968ebcba
+  taskStatus: completed
+  type: snapshot
+headers:
+  Content-Length: '484'
+  Content-Type: application/json
+  Date: Tue, 01 Dec 2026 08:47:10 GMT
+redirect_query_params: {}
+status_code: 200

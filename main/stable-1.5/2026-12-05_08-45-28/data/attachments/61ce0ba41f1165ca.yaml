@@ -1,0 +1,13 @@
+allow_redirects: false
+headers: {}
+json:
+  ReservationDuration: 15
+  ReservationKeys:
+  - ID: p9999.9998
+    Key: p9999.9998:rk:ddc18bac-3edc-40ee-9aea-f3a758b677a5
+  - ID: p9999.9999
+    Key: p9999.9999:rk:1b013071-4a79-48a5-873f-7794bc8f0968
+method: POST
+stream: false
+url: http://cray-smd:27779/hsm/v2/locks/service/reservations/renew
+verify: false

@@ -1,0 +1,24 @@
+body:
+  automaticExpirationTime: '2026-12-01T08:34:20.567521288Z'
+  createTime: '2026-11-30T08:34:20.567521228Z'
+  operation: Hard-Restart
+  taskCounts:
+    failed: 1
+    in-progress: 0
+    new: 0
+    succeeded: 0
+    total: 1
+    un-supported: 0
+  tasks:
+  - error: Component is in the wrong power state
+    taskStatus: failed
+    taskStatusDescription: Component must be in the On state for Hard-Restart
+    xname: x1000c0s4b1n0
+  transitionID: 56633a1a-ed01-4bb0-a4cf-826fe209963a
+  transitionStatus: completed
+headers:
+  Content-Length: '492'
+  Content-Type: application/json
+  Date: Mon, 30 Nov 2026 08:34:20 GMT
+redirect_query_params: {}
+status_code: 200

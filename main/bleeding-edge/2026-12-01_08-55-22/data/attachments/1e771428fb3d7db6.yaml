@@ -1,0 +1,26 @@
+body:
+  automaticExpirationTime: '2026-12-02T08:47:16.055572635Z'
+  createTime: '2026-12-01T08:47:16.05557246Z'
+  operation: Hard-Restart
+  taskCounts:
+    failed: 0
+    in-progress: 0
+    new: 0
+    succeeded: 2
+    total: 2
+    un-supported: 0
+  tasks:
+  - taskStatus: succeeded
+    taskStatusDescription: Transition confirmed, on
+    xname: x1000c0s7b0n1
+  - taskStatus: succeeded
+    taskStatusDescription: Transition confirmed, on
+    xname: x1000c0s0b0n1
+  transitionID: 530c0a72-820f-4cab-80c9-3a1605d2017a
+  transitionStatus: completed
+headers:
+  Content-Length: '522'
+  Content-Type: application/json
+  Date: Tue, 01 Dec 2026 08:48:16 GMT
+redirect_query_params: {}
+status_code: 200
