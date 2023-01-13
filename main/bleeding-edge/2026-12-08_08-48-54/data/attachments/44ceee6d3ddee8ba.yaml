@@ -1,0 +1,111 @@
+body:
+  Arch:
+  - ARM
+  - UNKNOWN
+  - Other
+  - X86
+  Class:
+  - River
+  - Mountain
+  - Hill
+  Flag:
+  - Alert
+  - Locked
+  - Unknown
+  - OK
+  - Warning
+  - Warning
+  NetType:
+  - Sling
+  - Infiniband
+  - Ethernet
+  - OEM
+  - None
+  Role:
+  - Storage
+  - Management
+  - Compute
+  - Service
+  - System
+  - Application
+  State:
+  - 'Off'
+  - 'On'
+  - Standby
+  - Halt
+  - Ready
+  - Unknown
+  - Empty
+  - Populated
+  SubRole:
+  - Master
+  - Worker
+  - Storage
+  - UAN
+  - Gateway
+  - LNETRouter
+  - Visualization
+  - UserDefined
+  Type:
+  - Node
+  - CabinetCDU
+  - Drive
+  - NodeBMC
+  - HSNBoard
+  - VirtualNode
+  - RouterModule
+  - RouterBMC
+  - HSNLink
+  - AllComp
+  - NodeEnclosurePowerSupply
+  - NodePowerConnector
+  - NodeNic
+  - NodeHsnNic
+  - HSNConnector
+  - HSNConnectorPort
+  - MgmtSwitch
+  - CEC
+  - CabinetBMC
+  - NodeFpga
+  - RouterTOR
+  - MgmtSwitchConnector
+  - MgmtHLSwitchEnclosure
+  - All
+  - CabinetPDUController
+  - CabinetPDU
+  - CabinetPDUPowerConnector
+  - ChassisBMCNic
+  - ComputeModule
+  - NodeEnclosure
+  - RouterFpga
+  - AllSvc
+  - CabinetPDUNic
+  - StorageGroup
+  - NodeAccel
+  - Processor
+  - RouterPowerConnector
+  - HSNAsic
+  - System
+  - CDU
+  - Cabinet
+  - CMMFpga
+  - NodeAccelRiser
+  - Memory
+  - RouterTORFpga
+  - RouterBMCNic
+  - SMSBox
+  - Chassis
+  - ChassisBMC
+  - CMMRectifier
+  - NodeBMCNic
+  - MgmtHLSwitch
+  - INVALID
+  - Partition
+  - CDUMgmtSwitch
+  - CabinetPDUOutlet
+headers:
+  Content-Length: '1221'
+  Content-Type: application/json
+  Date: Tue, 08 Dec 2026 08:21:29 GMT
+redirect_query_params: {}
+status_code: 200

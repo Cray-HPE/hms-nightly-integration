@@ -1,0 +1,24 @@
+body:
+  automaticExpirationTime: '2026-12-13T08:34:00.578445016Z'
+  createTime: '2026-12-12T08:34:00.578444936Z'
+  operation: Force-Off
+  taskCounts:
+    failed: 1
+    in-progress: 0
+    new: 0
+    succeeded: 0
+    total: 1
+    un-supported: 0
+  tasks:
+  - error: Unable to reserve component
+    taskStatus: failed
+    taskStatusDescription: Failed to achieve transition
+    xname: x1000c0s0b1n1
+  transitionID: 5d4534f4-e3c9-4405-80f7-1f365bcdd80a
+  transitionStatus: completed
+headers:
+  Content-Length: '457'
+  Content-Type: application/json
+  Date: Sat, 12 Dec 2026 08:34:16 GMT
+redirect_query_params: {}
+status_code: 200

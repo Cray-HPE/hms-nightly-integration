@@ -1,0 +1,24 @@
+body:
+  automaticExpirationTime: '2026-12-09T08:48:32.609690883Z'
+  createTime: '2026-12-08T08:48:32.609690843Z'
+  operation: 'On'
+  taskCounts:
+    failed: 0
+    in-progress: 0
+    new: 0
+    succeeded: 0
+    total: 1
+    un-supported: 1
+  tasks:
+  - error: No power control for component type NodeEnclosure
+    taskStatus: unsupported
+    taskStatusDescription: Failed to achieve transition
+    xname: x3000c0s5e0
+  transitionID: e6d5de11-30fc-4200-be6c-cd898082fe56
+  transitionStatus: completed
+headers:
+  Content-Length: '475'
+  Content-Type: application/json
+  Date: Tue, 08 Dec 2026 08:48:32 GMT
+redirect_query_params: {}
+status_code: 200

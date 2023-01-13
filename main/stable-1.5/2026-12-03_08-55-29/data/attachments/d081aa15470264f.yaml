@@ -1,0 +1,26 @@
+body:
+  automaticExpirationTime: '2026-12-04T08:36:05.391829338Z'
+  createTime: '2026-12-03T08:36:05.391829267Z'
+  operation: Hard-Restart
+  taskCounts:
+    failed: 0
+    in-progress: 2
+    new: 0
+    succeeded: 0
+    total: 2
+    un-supported: 0
+  tasks:
+  - taskStatus: in-progress
+    taskStatusDescription: Confirming successful transition, gracefulshutdown
+    xname: x1000c0s5b0n1
+  - taskStatus: in-progress
+    taskStatusDescription: Confirming successful transition, gracefulshutdown
+    xname: x1000c0s0b1n1
+  transitionID: d3306ef5-ab7c-4dca-96f4-2ead83aee955
+  transitionStatus: in-progress
+headers:
+  Content-Length: '581'
+  Content-Type: application/json
+  Date: Thu, 03 Dec 2026 08:36:22 GMT
+redirect_query_params: {}
+status_code: 200

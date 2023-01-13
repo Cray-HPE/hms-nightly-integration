@@ -1,0 +1,111 @@
+body:
+  Arch:
+  - UNKNOWN
+  - Other
+  - X86
+  - ARM
+  Class:
+  - Hill
+  - River
+  - Mountain
+  Flag:
+  - Warning
+  - Warning
+  - Alert
+  - Locked
+  - Unknown
+  - OK
+  NetType:
+  - None
+  - Sling
+  - Infiniband
+  - Ethernet
+  - OEM
+  Role:
+  - System
+  - Application
+  - Storage
+  - Management
+  - Compute
+  - Service
+  State:
+  - Empty
+  - Populated
+  - 'Off'
+  - 'On'
+  - Standby
+  - Halt
+  - Ready
+  - Unknown
+  SubRole:
+  - Storage
+  - Master
+  - Worker
+  - UAN
+  - Gateway
+  - LNETRouter
+  - Visualization
+  - UserDefined
+  Type:
+  - CDU
+  - CabinetPDUController
+  - CMMRectifier
+  - NodeBMC
+  - Node
+  - INVALID
+  - CabinetPDU
+  - NodeFpga
+  - Memory
+  - RouterFpga
+  - RouterTOR
+  - RouterTORFpga
+  - AllSvc
+  - CabinetPDUPowerConnector
+  - ChassisBMC
+  - NodeHsnNic
+  - NodeAccel
+  - Processor
+  - RouterModule
+  - MgmtHLSwitchEnclosure
+  - Partition
+  - CabinetPDUNic
+  - NodeAccelRiser
+  - RouterBMCNic
+  - HSNAsic
+  - MgmtSwitchConnector
+  - MgmtHLSwitch
+  - CabinetCDU
+  - CabinetPDUOutlet
+  - Cabinet
+  - RouterBMC
+  - HSNConnector
+  - MgmtSwitch
+  - AllComp
+  - CEC
+  - ChassisBMCNic
+  - NodeEnclosure
+  - NodeEnclosurePowerSupply
+  - RouterPowerConnector
+  - HSNLink
+  - SMSBox
+  - CDUMgmtSwitch
+  - CabinetBMC
+  - Chassis
+  - StorageGroup
+  - Drive
+  - NodeBMCNic
+  - HSNBoard
+  - CMMFpga
+  - ComputeModule
+  - NodePowerConnector
+  - VirtualNode
+  - NodeNic
+  - HSNConnectorPort
+  - All
+  - System
+headers:
+  Content-Length: '1221'
+  Content-Type: application/json
+  Date: Sat, 05 Dec 2026 08:19:08 GMT
+redirect_query_params: {}
+status_code: 200

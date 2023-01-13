@@ -1,0 +1,108 @@
+body:
+  Arch:
+  - X86
+  - ARM
+  - UNKNOWN
+  - Other
+  Class:
+  - River
+  - Mountain
+  - Hill
+  Flag:
+  - Unknown
+  - OK
+  - Warning
+  - Warning
+  - Alert
+  - Locked
+  NetType:
+  - Sling
+  - Infiniband
+  - Ethernet
+  - OEM
+  - None
+  Role:
+  - Application
+  - Storage
+  - Management
+  - Compute
+  - Service
+  - System
+  State:
+  - Ready
+  - Unknown
+  - Empty
+  - Populated
+  - 'Off'
+  - 'On'
+  - Standby
+  - Halt
+  SubRole:
+  - UAN
+  - Gateway
+  - LNETRouter
+  - Visualization
+  - UserDefined
+  - Master
+  - Worker
+  - Storage
+  Type:
+  - HSNAsic
+  - MgmtHLSwitch
+  - SMSBox
+  - RouterTORFpga
+  - HSNLink
+  - Partition
+  - System
+  - CabinetPDU
+  - Memory
+  - CDUMgmtSwitch
+  - NodePowerConnector
+  - RouterBMCNic
+  - Cabinet
+  - NodeAccelRiser
+  - All
+  - AllSvc
+  - CEC
+  - NodeBMCNic
+  - CabinetPDUController
+  - CMMFpga
+  - RouterModule
+  - RouterPowerConnector
+  - HSNConnectorPort
+  - CabinetPDUNic
+  - MgmtSwitch
+  - NodeAccel
+  - RouterFpga
+  - AllComp
+  - ComputeModule
+  - StorageGroup
+  - Drive
+  - CabinetPDUPowerConnector
+  - ChassisBMC
+  - Processor
+  - CabinetPDUOutlet
+  - NodeFpga
+  - NodeEnclosure
+  - INVALID
+  - CDU
+  - CabinetCDU
+  - HSNBoard
+  - Node
+  - NodeNic
+  - HSNConnector
+  - RouterBMC
+  - ChassisBMCNic
+  - NodeBMC
+  - NodeEnclosurePowerSupply
+  - NodeHsnNic
+  - CabinetBMC
+  - Chassis
+  - CMMRectifier
+  - MgmtSwitchConnector
+headers:
+  Content-Length: '1171'
+  Content-Type: application/json
+  Date: Sun, 06 Dec 2026 08:20:29 GMT
+redirect_query_params: {}
+status_code: 200

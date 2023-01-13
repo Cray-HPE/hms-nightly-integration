@@ -1,0 +1,25 @@
+body:
+  automaticExpirationTime: '2026-12-09T08:48:30.565667652Z'
+  createTime: '2026-12-08T08:48:30.565667592Z'
+  operation: 'On'
+  taskCounts:
+    failed: 0
+    in-progress: 0
+    new: 0
+    succeeded: 0
+    total: 1
+    un-supported: 1
+  tasks:
+  - error: Unsupported for transition operation
+    taskStatus: unsupported
+    taskStatusDescription: Component does not support the specified transition operation,
+      On
+    xname: x3000c0s5b0
+  transitionID: 14eb421d-4ce8-406c-b31a-d1718c0d977f
+  transitionStatus: completed
+headers:
+  Content-Length: '499'
+  Content-Type: application/json
+  Date: Tue, 08 Dec 2026 08:48:31 GMT
+redirect_query_params: {}
+status_code: 200

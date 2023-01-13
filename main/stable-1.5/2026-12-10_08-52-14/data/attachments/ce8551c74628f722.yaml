@@ -1,0 +1,12 @@
+allow_redirects: false
+headers: {}
+json:
+  DeputyKeys:
+  - ID: p9999.9998
+    Key: p9999.9998:dk:782d5d53-e043-4a76-98ae-1e062b358111
+  - ID: p9999.9999
+    Key: p9999.9999:dk:33491ec6-5833-449d-b70b-c058b6562bd2
+method: POST
+stream: false
+url: http://cray-smd:27779/hsm/v2/locks/service/reservations/check
+verify: false

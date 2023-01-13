@@ -1,0 +1,111 @@
+body:
+  Arch:
+  - X86
+  - ARM
+  - UNKNOWN
+  - Other
+  Class:
+  - River
+  - Mountain
+  - Hill
+  Flag:
+  - OK
+  - Warning
+  - Warning
+  - Alert
+  - Locked
+  - Unknown
+  NetType:
+  - Sling
+  - Infiniband
+  - Ethernet
+  - OEM
+  - None
+  Role:
+  - Application
+  - Storage
+  - Management
+  - Compute
+  - Service
+  - System
+  State:
+  - Halt
+  - Ready
+  - Unknown
+  - Empty
+  - Populated
+  - 'Off'
+  - 'On'
+  - Standby
+  SubRole:
+  - UAN
+  - Gateway
+  - LNETRouter
+  - Visualization
+  - UserDefined
+  - Master
+  - Worker
+  - Storage
+  Type:
+  - Partition
+  - VirtualNode
+  - RouterBMCNic
+  - RouterPowerConnector
+  - NodeBMC
+  - CDUMgmtSwitch
+  - CabinetBMC
+  - ComputeModule
+  - NodeFpga
+  - INVALID
+  - StorageGroup
+  - Processor
+  - CDU
+  - CabinetPDU
+  - CabinetPDUPowerConnector
+  - RouterBMC
+  - CabinetCDU
+  - NodeEnclosurePowerSupply
+  - RouterTORFpga
+  - HSNConnectorPort
+  - CabinetPDUNic
+  - ChassisBMCNic
+  - NodeNic
+  - MgmtHLSwitchEnclosure
+  - System
+  - CEC
+  - NodePowerConnector
+  - NodeHsnNic
+  - AllSvc
+  - NodeEnclosure
+  - HSNLink
+  - AllComp
+  - Drive
+  - Node
+  - SMSBox
+  - CabinetPDUOutlet
+  - HSNBoard
+  - HSNAsic
+  - ChassisBMC
+  - CMMRectifier
+  - NodeAccelRiser
+  - Memory
+  - CabinetPDUController
+  - HSNConnector
+  - NodeBMCNic
+  - RouterModule
+  - RouterFpga
+  - MgmtSwitchConnector
+  - All
+  - Cabinet
+  - CMMFpga
+  - MgmtSwitch
+  - Chassis
+  - NodeAccel
+  - RouterTOR
+  - MgmtHLSwitch
+headers:
+  Content-Length: '1221'
+  Content-Type: application/json
+  Date: Wed, 09 Dec 2026 08:25:06 GMT
+redirect_query_params: {}
+status_code: 200
