@@ -1,0 +1,24 @@
+body:
+  automaticExpirationTime: '2026-12-10T08:24:08.455691842Z'
+  createTime: '2026-12-09T08:24:08.455691772Z'
+  operation: 'On'
+  taskCounts:
+    failed: 1
+    in-progress: 0
+    new: 0
+    succeeded: 0
+    total: 1
+    un-supported: 0
+  tasks:
+  - error: Invalid xname
+    taskStatus: failed
+    taskStatusDescription: Failed to achieve transition
+    xname: FAKE
+  transitionID: 069d0e8a-5c4f-4d0d-8e02-1e547fcc9f4f
+  transitionStatus: completed
+headers:
+  Content-Length: '427'
+  Content-Type: application/json
+  Date: Wed, 09 Dec 2026 08:24:08 GMT
+redirect_query_params: {}
+status_code: 200

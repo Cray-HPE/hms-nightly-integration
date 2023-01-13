@@ -1,0 +1,26 @@
+body:
+  automaticExpirationTime: '2026-12-17T08:24:44.0359889Z'
+  createTime: '2026-12-16T08:24:44.03598883Z'
+  operation: Force-Off
+  taskCounts:
+    failed: 0
+    in-progress: 2
+    new: 0
+    succeeded: 0
+    total: 2
+    un-supported: 0
+  tasks:
+  - taskStatus: in-progress
+    taskStatusDescription: Confirming successful transition, forceoff
+    xname: x1000c0s6b0n1
+  - taskStatus: in-progress
+    taskStatusDescription: Confirming successful transition, forceoff
+    xname: x1000c0s6b0n0
+  transitionID: 8dcd6443-9d0c-4a41-847a-7b62e237c06e
+  transitionStatus: in-progress
+headers:
+  Content-Length: '559'
+  Content-Type: application/json
+  Date: Wed, 16 Dec 2026 08:24:45 GMT
+redirect_query_params: {}
+status_code: 200

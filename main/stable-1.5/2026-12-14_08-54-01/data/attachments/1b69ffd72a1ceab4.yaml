@@ -1,0 +1,25 @@
+body:
+  automaticExpirationTime: '2026-12-15T08:33:15.714064937Z'
+  createTime: '2026-12-14T08:33:15.714064807Z'
+  operation: 'On'
+  taskCounts:
+    failed: 1
+    in-progress: 0
+    new: 0
+    succeeded: 0
+    total: 1
+    un-supported: 0
+  tasks:
+  - error: Transition aborted
+    taskStatus: failed
+    taskStatusDescription: Aborted. Last status - Confirming successful transition,
+      on
+    xname: x1000c0s4b1n0
+  transitionID: 6f6d0bc6-536c-47bd-bdfe-34a0230000e2
+  transitionStatus: aborted
+headers:
+  Content-Length: '470'
+  Content-Type: application/json
+  Date: Mon, 14 Dec 2026 08:33:15 GMT
+redirect_query_params: {}
+status_code: 200

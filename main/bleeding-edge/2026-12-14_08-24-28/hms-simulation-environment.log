@@ -1,0 +1,1756 @@
+time="2026-12-14T08:24:27Z" level=warning msg="/home/runner/work/hms-nightly-integration/hms-nightly-integration/hms-simulation-environment/docker-compose.yaml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+time="2026-12-14T08:24:27Z" level=warning msg="/home/runner/work/hms-nightly-integration/hms-nightly-integration/hms-simulation-environment/docker-compose.hardware.yaml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+x1000c0s0b1-1  | INFO:root:Starting update thread
+x1000c0s0b1-1  | INFO:root:AUTH_CONFIG=root:0EGQWOpUbL:Administrator
+x1000c0s0b1-1  | DEBUG:root:set_auth_from_env called
+x1000c0s0b1-1  | DEBUG:root:set_users called
+x1000c0s0b1-1  | DEBUG:root:Using accounts from env
+x1000c0s0b1-1  | INFO:root:Mockup folder
+x1000c0s0b1-1  | INFO:root:Init ResourceDictionary.
+x1000c0s0b1-1  | INFO:root:Generic init called for type, EX425
+x1000c0s0b1-1  | INFO:root:CreatePower put called
+x1000c0s0b1-1  | DEBUG:root:added config for Node1/Controls/NodePowerLimit
+x1000c0s0b1-1  | INFO:root:CreatePower put called
+x1000c0s0b1-1  | DEBUG:root:added config for Node0/Controls/NodePowerLimit
+x1000c0s0b1-1  | INFO:root:Detected power limit schema is HPE Cray EX
+x1000c0s0b1-1  | INFO:root:CreateComputerSystem called
+x1000c0s0b1-1  | DEBUG:root:added config for Systems/Node0
+x1000c0s0b1-1  | INFO:root:CreateComputerSystem called
+x1000c0s0b1-1  | DEBUG:root:added config for Systems/Node1
+x1000c0s0b1-1  | INFO:root:CreateManager called
+x1000c0s0b1-1  | DEBUG:root:added config for Manager/BMC
+x1000c0s0b1-1  | INFO:root:CreateFirmwareTarget put called
+x1000c0s0b1-1  | DEBUG:root:added config for Node1.HPCNet0
+x1000c0s0b1-1  | INFO:root:CreateFirmwareTarget put called
+x1000c0s0b1-1  | DEBUG:root:added config for BMC
+x1000c0s0b1-1  | INFO:root:CreateFirmwareTarget put called
+x1000c0s0b1-1  | DEBUG:root:added config for Node1.ManagementEthernet
+x1000c0s0b1-1  | INFO:root:CreateFirmwareTarget put called
+x1000c0s0b1-1  | DEBUG:root:added config for FPGA0
+x1000c0s0b1-1  | INFO:root:CreateFirmwareTarget put called
+x1000c0s0b1-1  | DEBUG:root:added config for Node0.HPCNet0
+x1000c0s0b1-1  | INFO:root:CreateFirmwareTarget put called
+x1000c0s0b1-1  | DEBUG:root:added config for Node1.BIOS
+x1000c0s0b1-1  | INFO:root:CreateFirmwareTarget put called
+x1000c0s0b1-1  | DEBUG:root:added config for Bootloader
+x1000c0s0b1-1  | INFO:root:CreateFirmwareTarget put called
+x1000c0s0b1-1  | DEBUG:root:added config for Node0.BIOS
+x1000c0s0b1-1  | INFO:root:CreateFirmwareTarget put called
+x1000c0s0b1-1  | DEBUG:root:added config for FPGA1
+x1000c0s0b1-1  | INFO:root:CreateFirmwareTarget put called
+x1000c0s0b1-1  | DEBUG:root:added config for Recovery
+x1000c0s0b1-1  | INFO:root:CreateFirmwareTarget put called
+x1000c0s0b1-1  | DEBUG:root:added config for Node0.ManagementEthernet
+x1000c0s0b1-1  | INFO:root:CreateEventService put called
+x1000c0s0b1-1  | INFO:root:Using HPE Cray EX redfish event schema
+x1000c0s0b1-1  | INFO:root:Using HPE Cray EX redfish event schema
+x1000c0s0b1-1  | DEBUG:root:added config for AccountService/2 - operator
+x1000c0s0b1-1  | DEBUG:root:added config for AccountService/3 - guest
+x1000c0s0b1-1  | DEBUG:root:added config for AccountService/1 - root
+x1000c0s0b1-1  | DEBUG:root:added config for AccountService
+x1000c0s0b1-1  | DEBUG:root:added config for SessionService
+x1000c0s0b1-1  | INFO:root:CreateCert called
+x1000c0s0b1-1  | DEBUG:root:added config for /redfish/v1/Managers/BMC/NetworkProtocol/HTTPS/Certificates/1
+x1000c0s0b1-1  | INFO:root:CreateNetworkProtocol called
+x1000c0s5b1-1  | INFO:root:Starting update thread
+x1000c0s5b1-1  | INFO:root:AUTH_CONFIG=root:0EGQWOpUbL:Administrator
+x1000c0s5b1-1  | DEBUG:root:set_auth_from_env called
+x1000c0s5b1-1  | DEBUG:root:set_users called
+x1000c0s5b1-1  | DEBUG:root:Using accounts from env
+x1000c0s5b1-1  | INFO:root:Mockup folder
+x1000c0s5b1-1  | INFO:root:Init ResourceDictionary.
+x1000c0s5b1-1  | INFO:root:Generic init called for type, EX425
+x1000c0s5b1-1  | INFO:root:CreatePower put called
+x1000c0s5b1-1  | DEBUG:root:added config for Node1/Controls/NodePowerLimit
+x1000c0s5b1-1  | INFO:root:CreatePower put called
+x1000c0s5b1-1  | DEBUG:root:added config for Node0/Controls/NodePowerLimit
+x1000c0s5b1-1  | INFO:root:Detected power limit schema is HPE Cray EX
+x1000c0s5b1-1  | INFO:root:CreateComputerSystem called
+x1000c0s5b1-1  | DEBUG:root:added config for Systems/Node0
+x1000c0s5b1-1  | INFO:root:CreateComputerSystem called
+x1000c0s5b1-1  | DEBUG:root:added config for Systems/Node1
+x1000c0s5b1-1  | INFO:root:CreateManager called
+x1000c0s5b1-1  | DEBUG:root:added config for Manager/BMC
+x1000c0s5b1-1  | INFO:root:CreateFirmwareTarget put called
+x1000c0s5b1-1  | DEBUG:root:added config for Node1.HPCNet0
+x1000c0s5b1-1  | INFO:root:CreateFirmwareTarget put called
+x1000c0s5b1-1  | DEBUG:root:added config for BMC
+x1000c0s5b1-1  | INFO:root:CreateFirmwareTarget put called
+x1000c0s5b1-1  | DEBUG:root:added config for Node1.ManagementEthernet
+x1000c0s5b1-1  | INFO:root:CreateFirmwareTarget put called
+x1000c0b0-1    | INFO:root:Starting update thread
+x1000c0b0-1    | INFO:root:AUTH_CONFIG=root:0EGQWOpUbL:Administrator
+x1000c0b0-1    | DEBUG:root:set_auth_from_env called
+x1000c0b0-1    | DEBUG:root:set_users called
+x1000c0b0-1    | DEBUG:root:Using accounts from env
+x1000c0b0-1    | INFO:root:Mockup folder
+x1000c0b0-1    | INFO:root:Init ResourceDictionary.
+x1000c0b0-1    | INFO:root:Generic init called for type, CMM
+x1000c0b0-1    | INFO:root:CreateChassis called
+x1000c0b0-1    | DEBUG:root:added config for Chassis/Blade7
+x1000c0b0-1    | INFO:root:CreateChassis called
+x1000c0b0-1    | DEBUG:root:added config for Chassis/Perif2
+x1000c0b0-1    | INFO:root:CreateChassis called
+x1000c0b0-1    | DEBUG:root:added config for Chassis/Perif0
+x1000c0b0-1    | INFO:root:CreateChassis called
+x1000c0b0-1    | DEBUG:root:added config for Chassis/Enclosure
+x1000c0b0-1    | INFO:root:CreateChassis called
+x1000c0b0-1    | DEBUG:root:added config for Chassis/Blade5
+x1000c0b0-1    | INFO:root:CreateChassis called
+x1000c0b0-1    | DEBUG:root:added config for Chassis/Blade0
+x1000c0b0-1    | INFO:root:CreateChassis called
+x1000c0b0-1    | DEBUG:root:added config for Chassis/Perif3
+x1000c0b0-1    | INFO:root:CreateChassis called
+x1000c0b0-1    | DEBUG:root:added config for Chassis/Blade2
+x1000c0b0-1    | INFO:root:CreateChassis called
+x1000c0b0-1    | DEBUG:root:added config for Chassis/Blade3
+x1000c0b0-1    | INFO:root:CreateChassis called
+x1000c0b0-1    | DEBUG:root:added config for Chassis/Blade4
+x1000c0b0-1    | INFO:root:CreateChassis called
+x1000c0b0-1    | DEBUG:root:added config for Chassis/Perif5
+x1000c0b0-1    | INFO:root:CreateChassis called
+x1000c0b0-1    | DEBUG:root:added config for Chassis/Perif1
+x1000c0b0-1    | INFO:root:CreateChassis called
+x1000c0b0-1    | DEBUG:root:added config for Chassis/Perif4
+x1000c0b0-1    | INFO:root:CreateChassis called
+x1000c0b0-1    | DEBUG:root:added config for Chassis/Blade6
+x1000c0b0-1    | INFO:root:CreateChassis called
+x1000c0b0-1    | DEBUG:root:added config for Chassis/Perif6
+x1000c0b0-1    | INFO:root:CreateChassis called
+x1000c0b0-1    | DEBUG:root:added config for Chassis/Blade1
+x1000c0b0-1    | INFO:root:CreateChassis called
+x1000c0b0-1    | DEBUG:root:added config for Chassis/Perif7
+x1000c0b0-1    | INFO:root:CreateManager called
+x1000c0b0-1    | DEBUG:root:added config for Manager/BMC
+x1000c0b0-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0b0-1    | DEBUG:root:added config for Rectifier1
+x1000c0b0-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0b0-1    | DEBUG:root:added config for FPGA0
+x1000c0b0-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0b0-1    | DEBUG:root:added config for Rectifier3
+x1000c0b0-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0b0-1    | DEBUG:root:added config for BMC
+x1000c0b0-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0b0-1    | DEBUG:root:added config for Rectifier0
+x1000c0b0-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0b0-1    | DEBUG:root:added config for Bootloader
+x1000c0b0-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0b0-1    | DEBUG:root:added config for Recovery
+x1000c0b0-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0b0-1    | DEBUG:root:added config for Rectifier2
+x1000c0b0-1    | INFO:root:CreateEventService put called
+x1000c0b0-1    | INFO:root:Using HPE Cray EX redfish event schema
+x1000c0b0-1    | INFO:root:Using HPE Cray EX redfish event schema
+x1000c0b0-1    | DEBUG:root:added config for AccountService/1 - root
+x1000c0b0-1    | DEBUG:root:added config for AccountService/3 - guest
+x1000c0b0-1    | DEBUG:root:added config for AccountService/2 - operator
+x1000c0b0-1    | DEBUG:root:added config for AccountService
+x1000c0b0-1    | DEBUG:root:added config for SessionService
+x1000c0b0-1    | INFO:root:CreateCert called
+x1000c0b0-1    | DEBUG:root:added config for /redfish/v1/Managers/BMC/NetworkProtocol/HTTPS/Certificates/1
+x1000c0b0-1    | INFO:root:CreateNetworkProtocol called
+x1000c0b0-1    | DEBUG:root:added config for BMC/NetworkProtocol
+x1000c0b0-1    |  * Redfish endpoint at localhost:443
+x1000c0b0-1    | CMM
+x1000c0b0-1    |  * Use HTTPS
+x1000c0b0-1    |  * Running in Redfish mode
+x1000c0b0-1    |  * Serving Flask app 'g' (lazy loading)
+x1000c0b0-1    |  * Environment: production
+x1000c0b0-1    |    WARNING: This is a development server. Do not use it in a production deployment.
+x1000c0b0-1    |    Use a production WSGI server instead.
+x1000c0b0-1    |  * Debug mode: off
+x1000c0b0-1    | INFO:werkzeug: * Running on all addresses (0.0.0.0)
+x1000c0b0-1    |    WARNING: This is a development server. Do not use it in a production deployment.
+x1000c0s5b1-1  | DEBUG:root:added config for FPGA0
+x1000c0s5b1-1  | INFO:root:CreateFirmwareTarget put called
+x1000c0s5b1-1  | DEBUG:root:added config for Node0.HPCNet0
+x1000c0s5b1-1  | INFO:root:CreateFirmwareTarget put called
+x1000c0s5b1-1  | DEBUG:root:added config for Node1.BIOS
+x1000c0s5b1-1  | INFO:root:CreateFirmwareTarget put called
+x1000c0s5b1-1  | DEBUG:root:added config for Bootloader
+x1000c0s5b1-1  | INFO:root:CreateFirmwareTarget put called
+x1000c0s5b1-1  | DEBUG:root:added config for Node0.BIOS
+x1000c0s5b1-1  | INFO:root:CreateFirmwareTarget put called
+x1000c0s5b1-1  | DEBUG:root:added config for FPGA1
+x1000c0s5b1-1  | INFO:root:CreateFirmwareTarget put called
+x1000c0s5b1-1  | DEBUG:root:added config for Recovery
+x1000c0s5b1-1  | INFO:root:CreateFirmwareTarget put called
+x1000c0s5b1-1  | DEBUG:root:added config for Node0.ManagementEthernet
+x1000c0s5b1-1  | INFO:root:CreateEventService put called
+x1000c0s5b1-1  | INFO:root:Using HPE Cray EX redfish event schema
+x1000c0s5b1-1  | INFO:root:Using HPE Cray EX redfish event schema
+x1000c0s5b1-1  | DEBUG:root:added config for AccountService/2 - operator
+x1000c0s5b1-1  | DEBUG:root:added config for AccountService/3 - guest
+x1000c0s5b1-1  | DEBUG:root:added config for AccountService/1 - root
+x1000c0s0b1-1  | DEBUG:root:added config for BMC/NetworkProtocol
+x1000c0s0b1-1  |  * Redfish endpoint at localhost:443
+x1000c0s0b1-1  | EX425
+x1000c0s0b1-1  |  * Use HTTPS
+x1000c0s0b1-1  |  * Running in Redfish mode
+x1000c0s0b1-1  |  * Serving Flask app 'g' (lazy loading)
+x1000c0s0b1-1  |  * Environment: production
+x1000c0s0b1-1  |    WARNING: This is a development server. Do not use it in a production deployment.
+x1000c0s0b1-1  |    Use a production WSGI server instead.
+x1000c0s0b1-1  |  * Debug mode: off
+x1000c0s0b1-1  | INFO:werkzeug: * Running on all addresses (0.0.0.0)
+x1000c0s0b1-1  |    WARNING: This is a development server. Do not use it in a production deployment.
+x1000c0s0b1-1  |  * Running on https://127.0.0.1:443
+x1000c0s0b1-1  |  * Running on https://172.18.0.7:443 (Press CTRL+C to quit)
+x1000c0b0-1    |  * Running on https://127.0.0.1:443
+x1000c0b0-1    |  * Running on https://172.18.0.2:443 (Press CTRL+C to quit)
+x1000c0s5b1-1  | DEBUG:root:added config for AccountService
+x1000c0s5b1-1  | DEBUG:root:added config for SessionService
+x1000c0s5b1-1  | INFO:root:CreateCert called
+x1000c0s5b1-1  | DEBUG:root:added config for /redfish/v1/Managers/BMC/NetworkProtocol/HTTPS/Certificates/1
+x1000c0s5b1-1  | INFO:root:CreateNetworkProtocol called
+x1000c0s5b1-1  | DEBUG:root:added config for BMC/NetworkProtocol
+x1000c0s5b1-1  |  * Redfish endpoint at localhost:443
+x1000c0s5b1-1  | EX425
+x1000c0s5b1-1  |  * Use HTTPS
+x1000c0s5b1-1  |  * Running in Redfish mode
+x1000c0s5b1-1  |  * Serving Flask app 'g' (lazy loading)
+x1000c0s5b1-1  |  * Environment: production
+x1000c0s5b1-1  |    WARNING: This is a development server. Do not use it in a production deployment.
+x1000c0s5b1-1  |    Use a production WSGI server instead.
+x1000c0s5b1-1  |  * Debug mode: off
+x1000c0s5b1-1  | INFO:werkzeug: * Running on all addresses (0.0.0.0)
+x1000c0s5b1-1  |    WARNING: This is a development server. Do not use it in a production deployment.
+x1000c0s5b1-1  |  * Running on https://127.0.0.1:443
+x1000c0s5b1-1  |  * Running on https://172.18.0.6:443 (Press CTRL+C to quit)
+cray-hmnfd-1   | 2026/12/14 08:24:26 Cray Notification Fanout Service started.
+cray-hmnfd-1   | 2026/12/14 08:24:26 Service name: 'cray-hmnfd'
+cray-hmnfd-1   | INFO: Setting KV URL from ETCD_HOST and ETCD_PORT (http://cray-hmnfd-etcd:2379)
+cray-hmnfd-1   | 2026/12/14 08:24:26 ETCD connection succeeded.
+cray-hmnfd-1   | 2026/12/14 08:24:27 K/V health check succeeded.
+cray-hmnfd-1   | 2026/12/14 08:24:27 Subscriber loop started.
+cray-hmnfd-1   | 2026/12/14 08:24:27 Auto-subscribing to SCNs.
+cray-hmnfd-1   | 2026/12/14 08:24:27 Listening on port 28600
+cray-hmnfd-1   | 2026/12/14 08:24:27 URLs:
+cray-hmnfd-1   | 2026/12/14 08:24:27     /hmi/v2/subscribe
+cray-hmnfd-1   | 2026/12/14 08:24:27     /hmi/v2/scn
+cray-hmnfd-1   | 2026/12/14 08:24:27     /hmi/v2/subscriptions
+cray-hmnfd-1   | 2026/12/14 08:24:27     /hmi/v2/params
+cray-hmnfd-1   | 2026/12/14 08:24:27     /hmi/v2/liveness
+cray-hmnfd-1   | 2026/12/14 08:24:27     /hmi/v2/readiness
+cray-hmnfd-1   | 2026/12/14 08:24:27     /hmi/v2/health
+cray-hmnfd-1   | 2026/12/14 08:24:27 Sending SCN subscription to HSM: {[] hmnfd   0xc0003601e8 [compute service] [] [] [Empty Populated Off On Standby Halt Ready] http://cray-hmnfd:28600/hmi/v1/scn}
+cray-hmnfd-1   | 2026/12/14 08:24:27 Starting up HTTP server.
+cray-hmnfd-1   | 2026/12/14 08:24:27 ERROR sending GET to HSM for node states: Get "http://cray-smd:27779/hsm/v2/State/Components?state=Off&state=Empty&state=Halt&stateonly=true&type=Node": dial tcp: lookup cray-smd on 127.0.0.11:53: server misbehaving
+cray-hmnfd-1   | 2026/12/14 08:24:27 ERROR sending POST to SM: Post "http://cray-smd:27779/hsm/v2/Subscriptions/SCN": dial tcp: lookup cray-smd on 127.0.0.11:53: server misbehaving
+cray-hmnfd-1   | 2026/12/14 08:24:27 ERROR sending HSM SCN subscription: Post "http://cray-smd:27779/hsm/v2/Subscriptions/SCN": dial tcp: lookup cray-smd on 127.0.0.11:53: server misbehaving retrying.
+cray-bss-etcd-1  | 2026-12-14 08:24:26.254988 I | pkg/flags: recognized and used environment variable ETCD_ADVERTISE_CLIENT_URLS=http://cray-bss-etcd:2379
+cray-bss-etcd-1  | 2026-12-14 08:24:26.255081 I | pkg/flags: recognized and used environment variable ETCD_LISTEN_CLIENT_URLS=http://0.0.0.0:2379
+cray-bss-etcd-1  | [WARNING] Deprecated '--logger=capnslog' flag is set; use '--logger=zap' flag instead
+cray-bss-etcd-1  | 2026-12-14 08:24:26.255139 I | etcdmain: etcd Version: 3.4.7
+cray-bss-etcd-1  | 2026-12-14 08:24:26.255144 I | etcdmain: Git SHA: e694b7bb0
+cray-bss-etcd-1  | 2026-12-14 08:24:26.255148 I | etcdmain: Go Version: go1.12.17
+cray-bss-etcd-1  | 2026-12-14 08:24:26.255151 I | etcdmain: Go OS/Arch: linux/amd64
+cray-bss-etcd-1  | 2026-12-14 08:24:26.255155 I | etcdmain: setting maximum number of CPUs to 4, total number of available CPUs is 4
+cray-bss-etcd-1  | 2026-12-14 08:24:26.255161 W | etcdmain: no data-dir provided, using default data-dir ./default.etcd
+cray-bss-etcd-1  | [WARNING] Deprecated '--logger=capnslog' flag is set; use '--logger=zap' flag instead
+cray-bss-etcd-1  | 2026-12-14 08:24:26.257897 I | embed: name = default
+cray-bss-etcd-1  | 2026-12-14 08:24:26.257905 I | embed: data dir = default.etcd
+cray-bss-etcd-1  | 2026-12-14 08:24:26.257910 I | embed: member dir = default.etcd/member
+cray-bss-etcd-1  | 2026-12-14 08:24:26.257915 I | embed: heartbeat = 100ms
+cray-bss-etcd-1  | 2026-12-14 08:24:26.257919 I | embed: election = 1000ms
+cray-bss-etcd-1  | 2026-12-14 08:24:26.257926 I | embed: snapshot count = 100000
+cray-bss-etcd-1  | 2026-12-14 08:24:26.257935 I | embed: advertise client URLs = http://cray-bss-etcd:2379
+cray-bss-etcd-1  | 2026-12-14 08:24:26.263508 I | etcdserver: starting member 8e9e05c52164694d in cluster cdf818194e3a8c32
+cray-bss-etcd-1  | raft2026/12/14 08:24:26 INFO: 8e9e05c52164694d switched to configuration voters=()
+x1000c0s6b1-1    | INFO:root:Starting update thread
+x1000c0s6b1-1    | INFO:root:AUTH_CONFIG=root:0EGQWOpUbL:Administrator
+x1000c0s6b1-1    | DEBUG:root:set_auth_from_env called
+x1000c0s6b1-1    | DEBUG:root:set_users called
+x1000c0s6b1-1    | DEBUG:root:Using accounts from env
+x1000c0s6b1-1    | INFO:root:Mockup folder
+x1000c0s6b1-1    | INFO:root:Init ResourceDictionary.
+x1000c0s6b1-1    | INFO:root:Generic init called for type, EX425
+x1000c0s6b1-1    | INFO:root:CreatePower put called
+x1000c0s6b1-1    | DEBUG:root:added config for Node1/Controls/NodePowerLimit
+x1000c0s6b1-1    | INFO:root:CreatePower put called
+x1000c0s6b1-1    | DEBUG:root:added config for Node0/Controls/NodePowerLimit
+x1000c0s1b1-1    | INFO:root:Starting update thread
+x1000c0s1b1-1    | INFO:root:AUTH_CONFIG=root:0EGQWOpUbL:Administrator
+x1000c0s1b1-1    | DEBUG:root:set_auth_from_env called
+x1000c0s1b1-1    | DEBUG:root:set_users called
+x1000c0s1b1-1    | DEBUG:root:Using accounts from env
+x1000c0s1b1-1    | INFO:root:Mockup folder
+x1000c0s1b1-1    | INFO:root:Init ResourceDictionary.
+x1000c0s1b1-1    | INFO:root:Generic init called for type, EX425
+x1000c0s1b1-1    | INFO:root:CreatePower put called
+x1000c0s1b1-1    | DEBUG:root:added config for Node1/Controls/NodePowerLimit
+x1000c0s1b1-1    | INFO:root:CreatePower put called
+x1000c0s1b1-1    | DEBUG:root:added config for Node0/Controls/NodePowerLimit
+x1000c0s1b1-1    | INFO:root:Detected power limit schema is HPE Cray EX
+x1000c0s1b1-1    | INFO:root:CreateComputerSystem called
+x1000c0s1b1-1    | DEBUG:root:added config for Systems/Node0
+x1000c0s1b1-1    | INFO:root:CreateComputerSystem called
+x1000c0s1b1-1    | DEBUG:root:added config for Systems/Node1
+x1000c0s1b1-1    | INFO:root:CreateManager called
+x1000c0s1b1-1    | DEBUG:root:added config for Manager/BMC
+x1000c0s1b1-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0s1b1-1    | DEBUG:root:added config for Node1.HPCNet0
+x1000c0s1b1-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0s1b1-1    | DEBUG:root:added config for BMC
+x1000c0s1b1-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0s1b1-1    | DEBUG:root:added config for Node1.ManagementEthernet
+x1000c0s1b1-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0s1b1-1    | DEBUG:root:added config for FPGA0
+x1000c0s1b1-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0s1b1-1    | DEBUG:root:added config for Node0.HPCNet0
+x1000c0s1b1-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0s1b1-1    | DEBUG:root:added config for Node1.BIOS
+x1000c0s1b1-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0s1b1-1    | DEBUG:root:added config for Bootloader
+x1000c0s1b1-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0s1b1-1    | DEBUG:root:added config for Node0.BIOS
+x1000c0s1b1-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0s1b1-1    | DEBUG:root:added config for FPGA1
+x1000c0s1b1-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0s1b1-1    | DEBUG:root:added config for Recovery
+x1000c0s1b1-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0s1b1-1    | DEBUG:root:added config for Node0.ManagementEthernet
+x1000c0s1b1-1    | INFO:root:CreateEventService put called
+x1000c0s1b1-1    | INFO:root:Using HPE Cray EX redfish event schema
+x1000c0s1b1-1    | INFO:root:Using HPE Cray EX redfish event schema
+x1000c0s1b1-1    | DEBUG:root:added config for AccountService/2 - operator
+x1000c0s1b1-1    | DEBUG:root:added config for AccountService/3 - guest
+x1000c0s1b1-1    | DEBUG:root:added config for AccountService/1 - root
+x1000c0s1b1-1    | DEBUG:root:added config for AccountService
+x1000c0s1b1-1    | DEBUG:root:added config for SessionService
+x1000c0s1b1-1    | INFO:root:CreateCert called
+x1000c0s1b1-1    | DEBUG:root:added config for /redfish/v1/Managers/BMC/NetworkProtocol/HTTPS/Certificates/1
+x1000c0s1b1-1    | INFO:root:CreateNetworkProtocol called
+x1000c0s1b1-1    | DEBUG:root:added config for BMC/NetworkProtocol
+x1000c0s1b1-1    |  * Redfish endpoint at localhost:443
+x1000c0s1b1-1    | EX425
+x1000c0s1b1-1    |  * Use HTTPS
+x1000c0s1b1-1    |  * Running in Redfish mode
+x1000c0s1b1-1    |  * Serving Flask app 'g' (lazy loading)
+x1000c0s1b1-1    |  * Environment: production
+x1000c0s1b1-1    |    WARNING: This is a development server. Do not use it in a production deployment.
+x1000c0s1b1-1    |    Use a production WSGI server instead.
+x1000c0s1b1-1    |  * Debug mode: off
+x1000c0s1b1-1    | INFO:werkzeug: * Running on all addresses (0.0.0.0)
+x1000c0s1b1-1    |    WARNING: This is a development server. Do not use it in a production deployment.
+x1000c0s1b1-1    |  * Running on https://127.0.0.1:443
+x1000c0s1b1-1    |  * Running on https://172.18.0.15:443 (Press CTRL+C to quit)
+cray-bss-etcd-1  | raft2026/12/14 08:24:26 INFO: 8e9e05c52164694d became follower at term 0
+cray-bss-etcd-1  | raft2026/12/14 08:24:26 INFO: newRaft 8e9e05c52164694d [peers: [], term: 0, commit: 0, applied: 0, lastindex: 0, lastterm: 0]
+cray-bss-etcd-1  | raft2026/12/14 08:24:26 INFO: 8e9e05c52164694d became follower at term 1
+cray-bss-etcd-1  | raft2026/12/14 08:24:26 INFO: 8e9e05c52164694d switched to configuration voters=(10276657743932975437)
+cray-bss-etcd-1  | 2026-12-14 08:24:26.270030 W | auth: simple token is not cryptographically signed
+cray-bss-etcd-1  | 2026-12-14 08:24:26.272486 I | etcdserver: starting server... [version: 3.4.7, cluster version: to_be_decided]
+cray-bss-etcd-1  | 2026-12-14 08:24:26.273017 I | etcdserver: 8e9e05c52164694d as single-node; fast-forwarding 9 ticks (election ticks 10)
+cray-bss-etcd-1  | raft2026/12/14 08:24:26 INFO: 8e9e05c52164694d switched to configuration voters=(10276657743932975437)
+cray-bss-etcd-1  | 2026-12-14 08:24:26.273452 I | etcdserver/membership: added member 8e9e05c52164694d [http://localhost:2380] to cluster cdf818194e3a8c32
+cray-bss-etcd-1  | 2026-12-14 08:24:26.280450 I | embed: listening for peers on 127.0.0.1:2380
+cray-bss-etcd-1  | raft2026/12/14 08:24:26 INFO: 8e9e05c52164694d is starting a new election at term 1
+cray-bss-etcd-1  | raft2026/12/14 08:24:26 INFO: 8e9e05c52164694d became candidate at term 2
+cray-bss-etcd-1  | raft2026/12/14 08:24:26 INFO: 8e9e05c52164694d received MsgVoteResp from 8e9e05c52164694d at term 2
+cray-bss-etcd-1  | raft2026/12/14 08:24:26 INFO: 8e9e05c52164694d became leader at term 2
+cray-bss-etcd-1  | raft2026/12/14 08:24:26 INFO: raft.node: 8e9e05c52164694d elected leader 8e9e05c52164694d at term 2
+cray-bss-etcd-1  | 2026-12-14 08:24:26.766573 I | etcdserver: published {Name:default ClientURLs:[http://cray-bss-etcd:2379]} to cluster cdf818194e3a8c32
+cray-bss-etcd-1  | 2026-12-14 08:24:26.766786 I | etcdserver: setting up the initial cluster version to 3.4
+cray-bss-etcd-1  | 2026-12-14 08:24:26.767423 I | embed: ready to serve client requests
+cray-bss-etcd-1  | 2026-12-14 08:24:26.767482 N | etcdserver/membership: set the initial cluster version to 3.4
+cray-bss-etcd-1  | 2026-12-14 08:24:26.767882 I | etcdserver/api: enabled capabilities for version 3.4
+cray-bss-etcd-1  | 2026-12-14 08:24:26.768117 N | embed: serving insecure client requests on [::]:2379, this is strongly discouraged!
+x1000c0s5b0-1    | INFO:root:Starting update thread
+x1000c0s5b0-1    | INFO:root:AUTH_CONFIG=root:0EGQWOpUbL:Administrator
+x1000c0s5b0-1    | DEBUG:root:set_auth_from_env called
+x1000c0s5b0-1    | DEBUG:root:set_users called
+x1000c0s5b0-1    | DEBUG:root:Using accounts from env
+x1000c0s5b0-1    | INFO:root:Mockup folder
+x1000c0s5b0-1    | INFO:root:Init ResourceDictionary.
+x1000c0s5b0-1    | INFO:root:Generic init called for type, EX425
+x1000c0s5b0-1    | INFO:root:CreatePower put called
+x1000c0s5b0-1    | DEBUG:root:added config for Node1/Controls/NodePowerLimit
+x1000c0s5b0-1    | INFO:root:CreatePower put called
+x1000c0s5b0-1    | DEBUG:root:added config for Node0/Controls/NodePowerLimit
+x1000c0s5b0-1    | INFO:root:Detected power limit schema is HPE Cray EX
+x1000c0s5b0-1    | INFO:root:CreateComputerSystem called
+x1000c0s5b0-1    | DEBUG:root:added config for Systems/Node0
+x1000c0s5b0-1    | INFO:root:CreateComputerSystem called
+x1000c0s5b0-1    | DEBUG:root:added config for Systems/Node1
+x1000c0s5b0-1    | INFO:root:CreateManager called
+x1000c0s5b0-1    | DEBUG:root:added config for Manager/BMC
+x1000c0s5b0-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0s5b0-1    | DEBUG:root:added config for Node1.HPCNet0
+x1000c0s5b0-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0s5b0-1    | DEBUG:root:added config for BMC
+x1000c0s5b0-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0s5b0-1    | DEBUG:root:added config for Node1.ManagementEthernet
+x1000c0s5b0-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0s5b0-1    | DEBUG:root:added config for FPGA0
+x1000c0s5b0-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0s5b0-1    | DEBUG:root:added config for Node0.HPCNet0
+x1000c0s5b0-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0s5b0-1    | DEBUG:root:added config for Node1.BIOS
+x1000c0s5b0-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0s5b0-1    | DEBUG:root:added config for Bootloader
+x1000c0s5b0-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0s5b0-1    | DEBUG:root:added config for Node0.BIOS
+x1000c0s5b0-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0s5b0-1    | DEBUG:root:added config for FPGA1
+x1000c0s5b0-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0s5b0-1    | DEBUG:root:added config for Recovery
+x1000c0s5b0-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0s5b0-1    | DEBUG:root:added config for Node0.ManagementEthernet
+x1000c0s5b0-1    | INFO:root:CreateEventService put called
+x1000c0s5b0-1    | INFO:root:Using HPE Cray EX redfish event schema
+x1000c0s5b0-1    | INFO:root:Using HPE Cray EX redfish event schema
+x1000c0s5b0-1    | DEBUG:root:added config for AccountService/2 - operator
+x1000c0s5b0-1    | DEBUG:root:added config for AccountService/3 - guest
+x1000c0s5b0-1    | DEBUG:root:added config for AccountService/1 - root
+x1000c0s5b0-1    | DEBUG:root:added config for AccountService
+x1000c0s5b0-1    | DEBUG:root:added config for SessionService
+x1000c0s5b0-1    | INFO:root:CreateCert called
+x1000c0s5b0-1    | DEBUG:root:added config for /redfish/v1/Managers/BMC/NetworkProtocol/HTTPS/Certificates/1
+x1000c0s5b0-1    | INFO:root:CreateNetworkProtocol called
+x1000c0s5b0-1    | DEBUG:root:added config for BMC/NetworkProtocol
+x1000c0s5b0-1    |  * Redfish endpoint at localhost:443
+x1000c0s5b0-1    | EX425
+x1000c0s5b0-1    |  * Use HTTPS
+x1000c0s5b0-1    |  * Running in Redfish mode
+x1000c0s5b0-1    |  * Serving Flask app 'g' (lazy loading)
+x1000c0s5b0-1    |  * Environment: production
+x1000c0s5b0-1    |    WARNING: This is a development server. Do not use it in a production deployment.
+x1000c0s5b0-1    |    Use a production WSGI server instead.
+x1000c0s5b0-1    |  * Debug mode: off
+x1000c0s5b0-1    | INFO:werkzeug: * Running on all addresses (0.0.0.0)
+x1000c0s5b0-1    |    WARNING: This is a development server. Do not use it in a production deployment.
+x1000c0s5b0-1    |  * Running on https://127.0.0.1:443
+x1000c0s5b0-1    |  * Running on https://172.18.0.4:443 (Press CTRL+C to quit)
+x1000c0s6b1-1    | INFO:root:Detected power limit schema is HPE Cray EX
+x1000c0s6b1-1    | INFO:root:CreateComputerSystem called
+x1000c0s6b1-1    | DEBUG:root:added config for Systems/Node0
+x1000c0s6b1-1    | INFO:root:CreateComputerSystem called
+x1000c0s6b1-1    | DEBUG:root:added config for Systems/Node1
+x1000c0s6b1-1    | INFO:root:CreateManager called
+x1000c0s6b1-1    | DEBUG:root:added config for Manager/BMC
+x1000c0s6b1-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0s6b1-1    | DEBUG:root:added config for Node1.HPCNet0
+x1000c0s6b1-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0s6b1-1    | DEBUG:root:added config for BMC
+x1000c0s6b1-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0s6b1-1    | DEBUG:root:added config for Node1.ManagementEthernet
+x1000c0s6b1-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0s6b1-1    | DEBUG:root:added config for FPGA0
+x1000c0s6b1-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0s6b1-1    | DEBUG:root:added config for Node0.HPCNet0
+x1000c0s6b1-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0s6b1-1    | DEBUG:root:added config for Node1.BIOS
+x1000c0s6b1-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0s6b1-1    | DEBUG:root:added config for Bootloader
+x1000c0s6b1-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0s6b1-1    | DEBUG:root:added config for Node0.BIOS
+x1000c0s6b1-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0s6b1-1    | DEBUG:root:added config for FPGA1
+x1000c0s6b1-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0s6b1-1    | DEBUG:root:added config for Recovery
+x1000c0s6b1-1    | INFO:root:CreateFirmwareTarget put called
+x1000c0s6b1-1    | DEBUG:root:added config for Node0.ManagementEthernet
+x1000c0s6b1-1    | INFO:root:CreateEventService put called
+x1000c0s6b1-1    | INFO:root:Using HPE Cray EX redfish event schema
+x1000c0s6b1-1    | INFO:root:Using HPE Cray EX redfish event schema
+x1000c0s6b1-1    | DEBUG:root:added config for AccountService/2 - operator
+x1000c0s6b1-1    | DEBUG:root:added config for AccountService/3 - guest
+x1000c0s6b1-1    | DEBUG:root:added config for AccountService/1 - root
+x1000c0s6b1-1    | DEBUG:root:added config for AccountService
+x1000c0s6b1-1    | DEBUG:root:added config for SessionService
+x1000c0s6b1-1    | INFO:root:CreateCert called
+x1000c0s6b1-1    | DEBUG:root:added config for /redfish/v1/Managers/BMC/NetworkProtocol/HTTPS/Certificates/1
+x1000c0s6b1-1    | INFO:root:CreateNetworkProtocol called
+x1000c0s6b1-1    | DEBUG:root:added config for BMC/NetworkProtocol
+x1000c0s6b1-1    | INFO:werkzeug: * Running on all addresses (0.0.0.0)
+x1000c0s6b1-1    |    WARNING: This is a development server. Do not use it in a production deployment.
+x1000c0s6b1-1    |  * Running on https://127.0.0.1:443
+x1000c0s6b1-1    |  * Running on https://172.18.0.5:443 (Press CTRL+C to quit)
+x1000c0s6b1-1    |  * Redfish endpoint at localhost:443
+x1000c0s6b1-1    | EX425
+x1000c0s6b1-1    |  * Use HTTPS
+x1000c0s6b1-1    |  * Running in Redfish mode
+x1000c0s6b1-1    |  * Serving Flask app 'g' (lazy loading)
+x1000c0s6b1-1    |  * Environment: production
+x1000c0s6b1-1    |    WARNING: This is a development server. Do not use it in a production deployment.
+x1000c0s6b1-1    |    Use a production WSGI server instead.
+x1000c0s6b1-1    |  * Debug mode: off
+x3000c0s6b0-1    | INFO:root:Starting update thread
+x3000c0s6b0-1    | INFO:root:AUTH_CONFIG=root:0EGQWOpUbL:Administrator
+x3000c0s6b0-1    | DEBUG:root:set_auth_from_env called
+x3000c0s6b0-1    | DEBUG:root:set_users called
+x3000c0s6b0-1    | DEBUG:root:Using accounts from env
+x3000c0s6b0-1    | INFO:root:Mockup folder
+x3000c0s6b0-1    | INFO:root:Init ResourceDictionary.
+x3000c0s6b0-1    | INFO:root:Generic init called for type, XL675d_A40
+x3000c0s6b0-1    | INFO:root:CreatePower called
+x3000c0s6b0-1    | DEBUG:root:added config for 1/Power/AccPowerService/PowerLimit
+x3000c0s6b0-1    | INFO:root:Detected power limit schema is HPE iLO
+x3000c0s6b0-1    | INFO:root:CreateComputerSystem called
+x3000c0s6b0-1    | DEBUG:root:added config for Systems/1
+x3000c0s6b0-1    | INFO:root:CreateManager called
+x3000c0s6b0-1    | DEBUG:root:added config for Manager/1
+x3000c0s6b0-1    | INFO:root:CreateFirmwareTarget put called
+x3000c0s6b0-1    | DEBUG:root:added config for 1
+x3000c0s6b0-1    | INFO:root:CreateFirmwareTarget put called
+x3000c0s6b0-1    | DEBUG:root:added config for 2
+x3000c0s6b0-1    | INFO:root:CreateFirmwareTarget put called
+x3000c0s6b0-1    | DEBUG:root:added config for 3
+x3000c0s6b0-1    | INFO:root:CreateFirmwareTarget put called
+x3000c0s6b0-1    | DEBUG:root:added config for 4
+x3000c0s6b0-1    | INFO:root:CreateFirmwareTarget put called
+x3000c0s6b0-1    | DEBUG:root:added config for 5
+x3000c0s6b0-1    | INFO:root:CreateFirmwareTarget put called
+x3000c0s6b0-1    | DEBUG:root:added config for 6
+x3000c0s6b0-1    | INFO:root:CreateFirmwareTarget put called
+x3000c0s6b0-1    | DEBUG:root:added config for 7
+x3000c0s6b0-1    | INFO:root:CreateFirmwareTarget put called
+x3000c0s6b0-1    | DEBUG:root:added config for 8
+x3000c0s6b0-1    | INFO:root:CreateFirmwareTarget put called
+x3000c0s6b0-1    | DEBUG:root:added config for 9
+x3000c0s6b0-1    | INFO:root:CreateFirmwareTarget put called
+x3000c0s6b0-1    | DEBUG:root:added config for 10
+x3000c0s6b0-1    | INFO:root:CreateFirmwareTarget put called
+x3000c0s6b0-1    | DEBUG:root:added config for 11
+x3000c0s6b0-1    | INFO:root:CreateFirmwareTarget put called
+x3000c0s6b0-1    | DEBUG:root:added config for 12
+x3000c0s6b0-1    | INFO:root:CreateFirmwareTarget put called
+x3000c0s6b0-1    | DEBUG:root:added config for 13
+x3000c0s6b0-1    | INFO:root:CreateFirmwareTarget put called
+x3000c0s6b0-1    | DEBUG:root:added config for 14
+x3000c0s6b0-1    | INFO:root:CreateFirmwareTarget put called
+x3000c0s6b0-1    | DEBUG:root:added config for 15
+x3000c0s6b0-1    | INFO:root:CreateFirmwareTarget put called
+x3000c0s6b0-1    | DEBUG:root:added config for 16
+x3000c0s6b0-1    | INFO:root:CreateFirmwareTarget put called
+x3000c0s6b0-1    | DEBUG:root:added config for 17
+x3000c0s6b0-1    | INFO:root:CreateFirmwareTarget put called
+x3000c0s6b0-1    | DEBUG:root:added config for 18
+x3000c0s6b0-1    | INFO:root:CreateFirmwareTarget put called
+x3000c0s6b0-1    | DEBUG:root:added config for 19
+x3000c0s6b0-1    | INFO:root:CreateFirmwareTarget put called
+x3000c0s6b0-1    | DEBUG:root:added config for 20
+x3000c0s6b0-1    | INFO:root:CreateFirmwareTarget put called
+x3000c0s6b0-1    | DEBUG:root:added config for 21
+x3000c0s6b0-1    | INFO:root:CreateFirmwareTarget put called
+x3000c0s6b0-1    | DEBUG:root:added config for 22
+x3000c0s6b0-1    | INFO:root:CreateFirmwareTarget put called
+x3000c0s6b0-1    | DEBUG:root:added config for 23
+x3000c0s6b0-1    | INFO:root:CreateEventService put called
+x3000c0s6b0-1    | INFO:root:Using Proliant iLO redfish event schema
+x3000c0s6b0-1    | INFO:root:Using Proliant iLO redfish event schema
+x3000c0s6b0-1    | DEBUG:root:added config for AccountService/1 - Administrator
+x3000c0s6b0-1    | DEBUG:root:added config for AccountService/2 - root
+x3000c0s6b0-1    | DEBUG:root:added config for AccountService
+x3000c0s6b0-1    | DEBUG:root:added config for SessionService
+x3000c0s6b0-1    | INFO:root:CreateNetworkProtocol called
+x3000c0s6b0-1    | DEBUG:root:added config for 1/NetworkProtocol
+x3000c0s6b0-1    |  * Redfish endpoint at localhost:443
+x3000c0s6b0-1    | XL675d_A40
+x3000c0s6b0-1    |  * Use HTTPS
+x3000c0s6b0-1    |  * Running in Redfish mode
+x3000c0s6b0-1    |  * Serving Flask app 'g' (lazy loading)
+x3000c0s6b0-1    |  * Environment: production
+x3000c0s6b0-1    |    WARNING: This is a development server. Do not use it in a production deployment.
+x3000c0s6b0-1    |    Use a production WSGI server instead.
+x3000c0s6b0-1    |  * Debug mode: off
+x3000c0s6b0-1    | INFO:werkzeug: * Running on all addresses (0.0.0.0)
+x3000c0s6b0-1    |    WARNING: This is a development server. Do not use it in a production deployment.
+x3000c0s6b0-1    |  * Running on https://127.0.0.1:443
+x3000c0s6b0-1    |  * Running on https://172.18.0.17:443 (Press CTRL+C to quit)
+x1000c0s6b0-1                   | INFO:root:Starting update thread
+x1000c0s6b0-1                   | INFO:root:AUTH_CONFIG=root:0EGQWOpUbL:Administrator
+x1000c0s6b0-1                   | DEBUG:root:set_auth_from_env called
+cray-shared-kafka-zookeeper-1   | ===> User
+cray-shared-kafka-zookeeper-1   | uid=1000(appuser) gid=1000(appuser) groups=1000(appuser)
+cray-shared-kafka-zookeeper-1   | ===> Configuring ...
+x1000c0s3b1-1                   | INFO:root:Starting update thread
+x1000c0s3b1-1                   | INFO:root:AUTH_CONFIG=root:0EGQWOpUbL:Administrator
+x1000c0s3b1-1                   | DEBUG:root:set_auth_from_env called
+x1000c0s3b1-1                   | DEBUG:root:set_users called
+x1000c0s3b1-1                   | DEBUG:root:Using accounts from env
+x1000c0s3b1-1                   | INFO:root:Mockup folder
+x1000c0s3b1-1                   | INFO:root:Init ResourceDictionary.
+x1000c0s3b1-1                   | INFO:root:Generic init called for type, EX425
+x1000c0s3b1-1                   | INFO:root:CreatePower put called
+x1000c0s3b1-1                   | DEBUG:root:added config for Node1/Controls/NodePowerLimit
+x1000c0s3b1-1                   | INFO:root:CreatePower put called
+x1000c0s3b1-1                   | DEBUG:root:added config for Node0/Controls/NodePowerLimit
+x1000c0s3b1-1                   | INFO:root:Detected power limit schema is HPE Cray EX
+x1000c0s3b1-1                   | INFO:root:CreateComputerSystem called
+x1000c0s3b1-1                   | DEBUG:root:added config for Systems/Node0
+x1000c0s3b1-1                   | INFO:root:CreateComputerSystem called
+x1000c0s3b1-1                   | DEBUG:root:added config for Systems/Node1
+x1000c0s3b1-1                   | INFO:root:CreateManager called
+x1000c0s3b1-1                   | DEBUG:root:added config for Manager/BMC
+x1000c0s3b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s3b1-1                   | DEBUG:root:added config for Node1.HPCNet0
+x1000c0s3b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s3b1-1                   | DEBUG:root:added config for BMC
+x1000c0s3b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s3b1-1                   | DEBUG:root:added config for Node1.ManagementEthernet
+x1000c0s3b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s3b1-1                   | DEBUG:root:added config for FPGA0
+x1000c0s3b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s3b1-1                   | DEBUG:root:added config for Node0.HPCNet0
+x1000c0s3b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s3b1-1                   | DEBUG:root:added config for Node1.BIOS
+x1000c0s3b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s3b1-1                   | DEBUG:root:added config for Bootloader
+x1000c0s3b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s3b1-1                   | DEBUG:root:added config for Node0.BIOS
+x1000c0s3b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s3b1-1                   | DEBUG:root:added config for FPGA1
+x1000c0s3b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s3b1-1                   | DEBUG:root:added config for Recovery
+x1000c0s3b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s3b1-1                   | DEBUG:root:added config for Node0.ManagementEthernet
+x1000c0s3b1-1                   | INFO:root:CreateEventService put called
+x1000c0s3b1-1                   | INFO:root:Using HPE Cray EX redfish event schema
+x1000c0s3b1-1                   | INFO:root:Using HPE Cray EX redfish event schema
+x1000c0s3b1-1                   | DEBUG:root:added config for AccountService/2 - operator
+x1000c0s3b1-1                   | DEBUG:root:added config for AccountService/3 - guest
+x1000c0s3b1-1                   | DEBUG:root:added config for AccountService/1 - root
+x1000c0s3b1-1                   | DEBUG:root:added config for AccountService
+x1000c0s3b1-1                   | DEBUG:root:added config for SessionService
+x1000c0s3b1-1                   | INFO:root:CreateCert called
+x1000c0s3b1-1                   | DEBUG:root:added config for /redfish/v1/Managers/BMC/NetworkProtocol/HTTPS/Certificates/1
+x1000c0s3b1-1                   | INFO:root:CreateNetworkProtocol called
+x1000c0s3b1-1                   | DEBUG:root:added config for BMC/NetworkProtocol
+x1000c0s3b1-1                   |  * Redfish endpoint at localhost:443
+x1000c0s3b1-1                   | EX425
+x1000c0s3b1-1                   |  * Use HTTPS
+x1000c0s3b1-1                   |  * Running in Redfish mode
+x1000c0s3b1-1                   |  * Serving Flask app 'g' (lazy loading)
+x1000c0s3b1-1                   |  * Environment: production
+x1000c0s3b1-1                   |    WARNING: This is a development server. Do not use it in a production deployment.
+x1000c0s3b1-1                   |    Use a production WSGI server instead.
+x1000c0s3b1-1                   |  * Debug mode: off
+x1000c0s3b1-1                   | INFO:werkzeug: * Running on all addresses (0.0.0.0)
+x1000c0s3b1-1                   |    WARNING: This is a development server. Do not use it in a production deployment.
+x1000c0s3b1-1                   |  * Running on https://127.0.0.1:443
+x1000c0s3b1-1                   |  * Running on https://172.18.0.20:443 (Press CTRL+C to quit)
+cray-hms-hmcollector-ingress-1  | time="2026-12-14T08:24:25Z" level=warning msg="CA URI is empty, creating non-cert validated HTTPS transport."
+cray-hms-hmcollector-ingress-1  | time="2026-12-14T08:24:25Z" level=warning msg="CA URI is empty, creating non-cert validated HTTPS transport."
+cray-hms-hmcollector-ingress-1  | {"level":"info","ts":1797236665.3848073,"msg":"Extended logging config","modes":"","xnames":"","supported modes":["errors"]}
+cray-hms-hmcollector-ingress-1  | {"level":"info","ts":1797236665.3848727,"msg":"Service/Instance name:","":"ab796438291d"}
+cray-hms-hmcollector-ingress-1  | {"level":"info","ts":1797236665.3849611,"msg":"hmcollector starting...","logLevel":"info"}
+cray-hms-hmcollector-ingress-1  | {"level":"info","ts":1797236665.3851628,"msg":"All RF threads paused."}
+cray-hms-hmcollector-ingress-1  | {"level":"info","ts":1797236665.3851805,"msg":"Creating Redfish HTTP client without CA trust bundle."}
+cray-hms-hmcollector-ingress-1  | {"level":"info","ts":1797236665.3852208,"msg":"Redfish HTTP client pair creation succeeded."}
+cray-hms-hmcollector-ingress-1  | {"level":"warn","ts":1797236665.3852334,"msg":"No CA bundle URI specified, not watching for CA changes."}
+cray-hms-hmcollector-ingress-1  | {"level":"info","ts":1797236665.385258,"msg":"REST collection endpoint enabled."}
+cray-hms-hmcollector-ingress-1  | {"level":"info","ts":1797236665.3852715,"msg":"Starting rest server."}
+cray-hms-hmcollector-ingress-1  | {"level":"info","ts":1797236665.3853242,"msg":"REST server started.","portStr":"80"}
+cray-hms-hmcollector-ingress-1  | {"level":"info","ts":1797236665.386031,"msg":"Connecting to Kafka broker...","BrokerAddress":"cray-shared-kafka:9092"}
+cray-hms-hmcollector-ingress-1  | {"level":"info","ts":1797236665.3976157,"msg":"Connected to Kafka broker.","broker":"Broker Address: cray-shared-kafka:9092, Topics: [cray-dmtf-resource-event]"}
+cray-hms-hmcollector-ingress-1  | {"level":"error","ts":1797236666.398422,"msg":"No brokers to ping..."}
+x1000c0s0b0-1                   | INFO:root:Starting update thread
+x1000c0s0b0-1                   | INFO:root:AUTH_CONFIG=root:0EGQWOpUbL:Administrator
+x1000c0s0b0-1                   | DEBUG:root:set_auth_from_env called
+x1000c0s0b0-1                   | DEBUG:root:set_users called
+x1000c0s0b0-1                   | DEBUG:root:Using accounts from env
+x1000c0s0b0-1                   | INFO:root:Mockup folder
+x1000c0s0b0-1                   | INFO:root:Init ResourceDictionary.
+x1000c0s0b0-1                   | INFO:root:Generic init called for type, EX425
+x1000c0s0b0-1                   | INFO:root:CreatePower put called
+x1000c0s0b0-1                   | DEBUG:root:added config for Node1/Controls/NodePowerLimit
+x1000c0s0b0-1                   | INFO:root:CreatePower put called
+x1000c0s0b0-1                   | DEBUG:root:added config for Node0/Controls/NodePowerLimit
+x1000c0s0b0-1                   | INFO:root:Detected power limit schema is HPE Cray EX
+x1000c0s0b0-1                   | INFO:root:CreateComputerSystem called
+x1000c0s0b0-1                   | DEBUG:root:added config for Systems/Node0
+x1000c0s0b0-1                   | INFO:root:CreateComputerSystem called
+x1000c0s0b0-1                   | DEBUG:root:added config for Systems/Node1
+x1000c0s0b0-1                   | INFO:root:CreateManager called
+x1000c0s0b0-1                   | DEBUG:root:added config for Manager/BMC
+x1000c0s0b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s0b0-1                   | DEBUG:root:added config for Node1.HPCNet0
+x1000c0s0b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s0b0-1                   | DEBUG:root:added config for BMC
+x1000c0s0b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s0b0-1                   | DEBUG:root:added config for Node1.ManagementEthernet
+x1000c0s0b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s0b0-1                   | DEBUG:root:added config for FPGA0
+x1000c0s0b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s0b0-1                   | DEBUG:root:added config for Node0.HPCNet0
+x1000c0s0b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s0b0-1                   | DEBUG:root:added config for Node1.BIOS
+x1000c0s0b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s0b0-1                   | DEBUG:root:added config for Bootloader
+x1000c0s0b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s0b0-1                   | DEBUG:root:added config for Node0.BIOS
+x1000c0s0b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s0b0-1                   | DEBUG:root:added config for FPGA1
+x1000c0s3b0-1                   | INFO:root:Starting update thread
+x1000c0s3b0-1                   | INFO:root:AUTH_CONFIG=root:0EGQWOpUbL:Administrator
+x1000c0s3b0-1                   | DEBUG:root:set_auth_from_env called
+x1000c0s3b0-1                   | DEBUG:root:set_users called
+x1000c0s3b0-1                   | DEBUG:root:Using accounts from env
+x1000c0s3b0-1                   | INFO:root:Mockup folder
+x1000c0s3b0-1                   | INFO:root:Init ResourceDictionary.
+x1000c0s3b0-1                   | INFO:root:Generic init called for type, EX425
+x1000c0s3b0-1                   | INFO:root:CreatePower put called
+x1000c0s3b0-1                   | DEBUG:root:added config for Node1/Controls/NodePowerLimit
+x1000c0s3b0-1                   | INFO:root:CreatePower put called
+x1000c0s3b0-1                   | DEBUG:root:added config for Node0/Controls/NodePowerLimit
+x1000c0s3b0-1                   | INFO:root:Detected power limit schema is HPE Cray EX
+x1000c0s3b0-1                   | INFO:root:CreateComputerSystem called
+x1000c0s3b0-1                   | DEBUG:root:added config for Systems/Node0
+x1000c0s3b0-1                   | INFO:root:CreateComputerSystem called
+x1000c0s3b0-1                   | DEBUG:root:added config for Systems/Node1
+x1000c0s3b0-1                   | INFO:root:CreateManager called
+x1000c0s3b0-1                   | DEBUG:root:added config for Manager/BMC
+x1000c0s3b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s3b0-1                   | DEBUG:root:added config for Node1.HPCNet0
+x1000c0s3b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s3b0-1                   | DEBUG:root:added config for BMC
+x1000c0s3b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s3b0-1                   | DEBUG:root:added config for Node1.ManagementEthernet
+x1000c0s3b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s3b0-1                   | DEBUG:root:added config for FPGA0
+x1000c0s3b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s3b0-1                   | DEBUG:root:added config for Node0.HPCNet0
+x1000c0s3b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s3b0-1                   | DEBUG:root:added config for Node1.BIOS
+x1000c0s3b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s3b0-1                   | DEBUG:root:added config for Bootloader
+x1000c0s3b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s3b0-1                   | DEBUG:root:added config for Node0.BIOS
+x1000c0s3b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s3b0-1                   | DEBUG:root:added config for FPGA1
+x1000c0s3b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s3b0-1                   | DEBUG:root:added config for Recovery
+x1000c0s3b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s3b0-1                   | DEBUG:root:added config for Node0.ManagementEthernet
+x1000c0s3b0-1                   | INFO:root:CreateEventService put called
+x1000c0s3b0-1                   | INFO:root:Using HPE Cray EX redfish event schema
+x1000c0s3b0-1                   | INFO:root:Using HPE Cray EX redfish event schema
+x1000c0s3b0-1                   | DEBUG:root:added config for AccountService/2 - operator
+x1000c0s3b0-1                   | DEBUG:root:added config for AccountService/3 - guest
+x1000c0s3b0-1                   | DEBUG:root:added config for AccountService/1 - root
+x1000c0s3b0-1                   | DEBUG:root:added config for AccountService
+x1000c0s3b0-1                   | DEBUG:root:added config for SessionService
+x1000c0s3b0-1                   | INFO:root:CreateCert called
+x1000c0s3b0-1                   | DEBUG:root:added config for /redfish/v1/Managers/BMC/NetworkProtocol/HTTPS/Certificates/1
+x1000c0s3b0-1                   | INFO:root:CreateNetworkProtocol called
+x1000c0s3b0-1                   | DEBUG:root:added config for BMC/NetworkProtocol
+x1000c0s3b0-1                   | INFO:werkzeug: * Running on all addresses (0.0.0.0)
+x1000c0s3b0-1                   |    WARNING: This is a development server. Do not use it in a production deployment.
+x1000c0s3b0-1                   |  * Running on https://127.0.0.1:443
+x1000c0s3b0-1                   |  * Running on https://172.18.0.3:443 (Press CTRL+C to quit)
+x1000c0s3b0-1                   |  * Redfish endpoint at localhost:443
+x1000c0s3b0-1                   | EX425
+x1000c0s3b0-1                   |  * Use HTTPS
+x1000c0s3b0-1                   |  * Running in Redfish mode
+x1000c0s3b0-1                   |  * Serving Flask app 'g' (lazy loading)
+x1000c0s3b0-1                   |  * Environment: production
+x1000c0s3b0-1                   |    WARNING: This is a development server. Do not use it in a production deployment.
+x1000c0s3b0-1                   |    Use a production WSGI server instead.
+x1000c0s3b0-1                   |  * Debug mode: off
+x1000c0s0b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s0b0-1                   | DEBUG:root:added config for Recovery
+x1000c0s0b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s0b0-1                   | DEBUG:root:added config for Node0.ManagementEthernet
+x1000c0s0b0-1                   | INFO:root:CreateEventService put called
+x1000c0s0b0-1                   | INFO:root:Using HPE Cray EX redfish event schema
+x1000c0s0b0-1                   | INFO:root:Using HPE Cray EX redfish event schema
+x1000c0s0b0-1                   | DEBUG:root:added config for AccountService/2 - operator
+x1000c0s0b0-1                   | DEBUG:root:added config for AccountService/3 - guest
+x1000c0s0b0-1                   | DEBUG:root:added config for AccountService/1 - root
+x1000c0s0b0-1                   | DEBUG:root:added config for AccountService
+x1000c0s0b0-1                   | DEBUG:root:added config for SessionService
+x1000c0s0b0-1                   | INFO:root:CreateCert called
+x1000c0s0b0-1                   | DEBUG:root:added config for /redfish/v1/Managers/BMC/NetworkProtocol/HTTPS/Certificates/1
+x1000c0s0b0-1                   | INFO:root:CreateNetworkProtocol called
+x1000c0s0b0-1                   | DEBUG:root:added config for BMC/NetworkProtocol
+x1000c0s0b0-1                   | INFO:werkzeug: * Running on all addresses (0.0.0.0)
+x1000c0s0b0-1                   |    WARNING: This is a development server. Do not use it in a production deployment.
+x1000c0s0b0-1                   |  * Running on https://127.0.0.1:443
+x1000c0s0b0-1                   |  * Running on https://172.18.0.18:443 (Press CTRL+C to quit)
+x1000c0s0b0-1                   |  * Redfish endpoint at localhost:443
+x1000c0s0b0-1                   | EX425
+x1000c0s0b0-1                   |  * Use HTTPS
+x1000c0s0b0-1                   |  * Running in Redfish mode
+x1000c0s0b0-1                   |  * Serving Flask app 'g' (lazy loading)
+x1000c0s0b0-1                   |  * Environment: production
+x1000c0s0b0-1                   |    WARNING: This is a development server. Do not use it in a production deployment.
+x1000c0s0b0-1                   |    Use a production WSGI server instead.
+x1000c0s0b0-1                   |  * Debug mode: off
+cray-fas-etcd-1                 | 2026-12-14 08:24:26.397872 I | pkg/flags: recognized and used environment variable ETCD_ADVERTISE_CLIENT_URLS=http://cray-fas-etcd:2379
+cray-fas-etcd-1                 | 2026-12-14 08:24:26.398108 I | pkg/flags: recognized and used environment variable ETCD_LISTEN_CLIENT_URLS=http://0.0.0.0:2379
+cray-fas-etcd-1                 | [WARNING] Deprecated '--logger=capnslog' flag is set; use '--logger=zap' flag instead
+cray-fas-etcd-1                 | 2026-12-14 08:24:26.398284 I | etcdmain: etcd Version: 3.4.7
+cray-fas-etcd-1                 | 2026-12-14 08:24:26.398308 I | etcdmain: Git SHA: e694b7bb0
+cray-fas-etcd-1                 | 2026-12-14 08:24:26.398400 I | etcdmain: Go Version: go1.12.17
+cray-fas-etcd-1                 | 2026-12-14 08:24:26.398427 I | etcdmain: Go OS/Arch: linux/amd64
+cray-fas-etcd-1                 | 2026-12-14 08:24:26.398511 I | etcdmain: setting maximum number of CPUs to 4, total number of available CPUs is 4
+cray-fas-etcd-1                 | 2026-12-14 08:24:26.398575 W | etcdmain: no data-dir provided, using default data-dir ./default.etcd
+cray-fas-etcd-1                 | [WARNING] Deprecated '--logger=capnslog' flag is set; use '--logger=zap' flag instead
+cray-fas-etcd-1                 | 2026-12-14 08:24:26.399267 I | embed: name = default
+cray-fas-etcd-1                 | 2026-12-14 08:24:26.399319 I | embed: data dir = default.etcd
+cray-fas-etcd-1                 | 2026-12-14 08:24:26.399344 I | embed: member dir = default.etcd/member
+cray-fas-etcd-1                 | 2026-12-14 08:24:26.399428 I | embed: heartbeat = 100ms
+cray-fas-etcd-1                 | 2026-12-14 08:24:26.399485 I | embed: election = 1000ms
+cray-fas-etcd-1                 | 2026-12-14 08:24:26.399511 I | embed: snapshot count = 100000
+cray-fas-etcd-1                 | 2026-12-14 08:24:26.399567 I | embed: advertise client URLs = http://cray-fas-etcd:2379
+cray-fas-etcd-1                 | 2026-12-14 08:24:26.406316 I | etcdserver: starting member 8e9e05c52164694d in cluster cdf818194e3a8c32
+cray-fas-etcd-1                 | raft2026/12/14 08:24:26 INFO: 8e9e05c52164694d switched to configuration voters=()
+cray-fas-etcd-1                 | raft2026/12/14 08:24:26 INFO: 8e9e05c52164694d became follower at term 0
+cray-fas-etcd-1                 | raft2026/12/14 08:24:26 INFO: newRaft 8e9e05c52164694d [peers: [], term: 0, commit: 0, applied: 0, lastindex: 0, lastterm: 0]
+cray-fas-etcd-1                 | raft2026/12/14 08:24:26 INFO: 8e9e05c52164694d became follower at term 1
+cray-fas-etcd-1                 | raft2026/12/14 08:24:26 INFO: 8e9e05c52164694d switched to configuration voters=(10276657743932975437)
+cray-fas-etcd-1                 | 2026-12-14 08:24:26.413744 W | auth: simple token is not cryptographically signed
+cray-fas-etcd-1                 | 2026-12-14 08:24:26.415797 I | etcdserver: starting server... [version: 3.4.7, cluster version: to_be_decided]
+cray-fas-etcd-1                 | 2026-12-14 08:24:26.416250 I | etcdserver: 8e9e05c52164694d as single-node; fast-forwarding 9 ticks (election ticks 10)
+cray-fas-etcd-1                 | raft2026/12/14 08:24:26 INFO: 8e9e05c52164694d switched to configuration voters=(10276657743932975437)
+cray-fas-etcd-1                 | 2026-12-14 08:24:26.417263 I | etcdserver/membership: added member 8e9e05c52164694d [http://localhost:2380] to cluster cdf818194e3a8c32
+cray-fas-etcd-1                 | 2026-12-14 08:24:26.420499 I | embed: listening for peers on 127.0.0.1:2380
+cray-fas-etcd-1                 | raft2026/12/14 08:24:27 INFO: 8e9e05c52164694d is starting a new election at term 1
+cray-fas-etcd-1                 | raft2026/12/14 08:24:27 INFO: 8e9e05c52164694d became candidate at term 2
+cray-fas-etcd-1                 | raft2026/12/14 08:24:27 INFO: 8e9e05c52164694d received MsgVoteResp from 8e9e05c52164694d at term 2
+cray-fas-etcd-1                 | raft2026/12/14 08:24:27 INFO: 8e9e05c52164694d became leader at term 2
+cray-fas-etcd-1                 | raft2026/12/14 08:24:27 INFO: raft.node: 8e9e05c52164694d elected leader 8e9e05c52164694d at term 2
+cray-fas-etcd-1                 | 2026-12-14 08:24:27.309734 I | etcdserver: setting up the initial cluster version to 3.4
+cray-fas-etcd-1                 | 2026-12-14 08:24:27.309857 I | etcdserver: published {Name:default ClientURLs:[http://cray-fas-etcd:2379]} to cluster cdf818194e3a8c32
+cray-fas-etcd-1                 | 2026-12-14 08:24:27.309988 I | embed: ready to serve client requests
+cray-fas-etcd-1                 | 2026-12-14 08:24:27.310034 N | etcdserver/membership: set the initial cluster version to 3.4
+cray-fas-etcd-1                 | 2026-12-14 08:24:27.310096 I | etcdserver/api: enabled capabilities for version 3.4
+cray-fas-etcd-1                 | 2026-12-14 08:24:27.310714 N | embed: serving insecure client requests on [::]:2379, this is strongly discouraged!
+cray-hbtd-1                     | 2026/12/14 08:24:25 Cray Node Heartbeat Monitor/Tracker started.
+cray-hbtd-1                     | 2026/12/14 08:24:25 Service name: '09e5ca812f5a'
+cray-hbtd-1                     | 2026/12/14 08:24:25 Waiting for HSM to be responsive...
+cray-hbtd-1                     | 2026/12/14 08:24:25 HSM is not responsive (0 seconds).
+cray-hmnfd-etcd-1               | 2026-12-14 08:24:26.544589 I | pkg/flags: recognized and used environment variable ETCD_ADVERTISE_CLIENT_URLS=http://cray-hmnfd-etcd:2379
+cray-hmnfd-etcd-1               | 2026-12-14 08:24:26.544856 I | pkg/flags: recognized and used environment variable ETCD_LISTEN_CLIENT_URLS=http://0.0.0.0:2379
+cray-hmnfd-etcd-1               | [WARNING] Deprecated '--logger=capnslog' flag is set; use '--logger=zap' flag instead
+cray-hmnfd-etcd-1               | 2026-12-14 08:24:26.545101 I | etcdmain: etcd Version: 3.4.7
+cray-hmnfd-etcd-1               | 2026-12-14 08:24:26.545107 I | etcdmain: Git SHA: e694b7bb0
+cray-hmnfd-etcd-1               | 2026-12-14 08:24:26.545111 I | etcdmain: Go Version: go1.12.17
+cray-hmnfd-etcd-1               | 2026-12-14 08:24:26.545115 I | etcdmain: Go OS/Arch: linux/amd64
+cray-hmnfd-etcd-1               | 2026-12-14 08:24:26.545120 I | etcdmain: setting maximum number of CPUs to 4, total number of available CPUs is 4
+cray-hmnfd-etcd-1               | 2026-12-14 08:24:26.545127 W | etcdmain: no data-dir provided, using default data-dir ./default.etcd
+cray-hmnfd-etcd-1               | [WARNING] Deprecated '--logger=capnslog' flag is set; use '--logger=zap' flag instead
+cray-hmnfd-etcd-1               | 2026-12-14 08:24:26.545959 I | embed: name = default
+cray-hmnfd-etcd-1               | 2026-12-14 08:24:26.546011 I | embed: data dir = default.etcd
+cray-hmnfd-etcd-1               | 2026-12-14 08:24:26.546019 I | embed: member dir = default.etcd/member
+cray-hmnfd-etcd-1               | 2026-12-14 08:24:26.546030 I | embed: heartbeat = 100ms
+cray-hmnfd-etcd-1               | 2026-12-14 08:24:26.546035 I | embed: election = 1000ms
+cray-hmnfd-etcd-1               | 2026-12-14 08:24:26.546039 I | embed: snapshot count = 100000
+cray-hmnfd-etcd-1               | 2026-12-14 08:24:26.546048 I | embed: advertise client URLs = http://cray-hmnfd-etcd:2379
+cray-hmnfd-etcd-1               | 2026-12-14 08:24:26.550525 I | etcdserver: starting member 8e9e05c52164694d in cluster cdf818194e3a8c32
+cray-hmnfd-etcd-1               | raft2026/12/14 08:24:26 INFO: 8e9e05c52164694d switched to configuration voters=()
+cray-hmnfd-etcd-1               | raft2026/12/14 08:24:26 INFO: 8e9e05c52164694d became follower at term 0
+cray-hmnfd-etcd-1               | raft2026/12/14 08:24:26 INFO: newRaft 8e9e05c52164694d [peers: [], term: 0, commit: 0, applied: 0, lastindex: 0, lastterm: 0]
+cray-hmnfd-etcd-1               | raft2026/12/14 08:24:26 INFO: 8e9e05c52164694d became follower at term 1
+cray-hmnfd-etcd-1               | raft2026/12/14 08:24:26 INFO: 8e9e05c52164694d switched to configuration voters=(10276657743932975437)
+cray-hmnfd-etcd-1               | 2026-12-14 08:24:26.558686 W | auth: simple token is not cryptographically signed
+cray-hmnfd-etcd-1               | 2026-12-14 08:24:26.562524 I | etcdserver: starting server... [version: 3.4.7, cluster version: to_be_decided]
+cray-hmnfd-etcd-1               | 2026-12-14 08:24:26.568640 I | etcdserver: 8e9e05c52164694d as single-node; fast-forwarding 9 ticks (election ticks 10)
+cray-hmnfd-etcd-1               | raft2026/12/14 08:24:26 INFO: 8e9e05c52164694d switched to configuration voters=(10276657743932975437)
+cray-hmnfd-etcd-1               | 2026-12-14 08:24:26.570711 I | etcdserver/membership: added member 8e9e05c52164694d [http://localhost:2380] to cluster cdf818194e3a8c32
+cray-hmnfd-etcd-1               | 2026-12-14 08:24:26.572263 I | embed: listening for peers on 127.0.0.1:2380
+cray-hmnfd-etcd-1               | raft2026/12/14 08:24:27 INFO: 8e9e05c52164694d is starting a new election at term 1
+cray-hmnfd-etcd-1               | raft2026/12/14 08:24:27 INFO: 8e9e05c52164694d became candidate at term 2
+cray-hmnfd-etcd-1               | raft2026/12/14 08:24:27 INFO: 8e9e05c52164694d received MsgVoteResp from 8e9e05c52164694d at term 2
+cray-hmnfd-etcd-1               | raft2026/12/14 08:24:27 INFO: 8e9e05c52164694d became leader at term 2
+cray-hmnfd-etcd-1               | raft2026/12/14 08:24:27 INFO: raft.node: 8e9e05c52164694d elected leader 8e9e05c52164694d at term 2
+cray-hmnfd-etcd-1               | 2026-12-14 08:24:27.454571 I | etcdserver: setting up the initial cluster version to 3.4
+cray-hmnfd-etcd-1               | 2026-12-14 08:24:27.454905 N | etcdserver/membership: set the initial cluster version to 3.4
+cray-hmnfd-etcd-1               | 2026-12-14 08:24:27.454959 I | etcdserver/api: enabled capabilities for version 3.4
+cray-hmnfd-etcd-1               | 2026-12-14 08:24:27.454981 I | etcdserver: published {Name:default ClientURLs:[http://cray-hmnfd-etcd:2379]} to cluster cdf818194e3a8c32
+cray-hmnfd-etcd-1               | 2026-12-14 08:24:27.455259 I | embed: ready to serve client requests
+cray-hmnfd-etcd-1               | 2026-12-14 08:24:27.456137 N | embed: serving insecure client requests on [::]:2379, this is strongly discouraged!
+x1000c0s6b0-1                   | DEBUG:root:set_users called
+x1000c0s6b0-1                   | DEBUG:root:Using accounts from env
+x1000c0s6b0-1                   | INFO:root:Mockup folder
+x1000c0s6b0-1                   | INFO:root:Init ResourceDictionary.
+x1000c0s6b0-1                   | INFO:root:Generic init called for type, EX425
+x1000c0s6b0-1                   | INFO:root:CreatePower put called
+x1000c0s6b0-1                   | DEBUG:root:added config for Node1/Controls/NodePowerLimit
+x1000c0s6b0-1                   | INFO:root:CreatePower put called
+x1000c0s6b0-1                   | DEBUG:root:added config for Node0/Controls/NodePowerLimit
+x1000c0s6b0-1                   | INFO:root:Detected power limit schema is HPE Cray EX
+x1000c0s6b0-1                   | INFO:root:CreateComputerSystem called
+x1000c0s6b0-1                   | DEBUG:root:added config for Systems/Node0
+x1000c0s6b0-1                   | INFO:root:CreateComputerSystem called
+x1000c0s6b0-1                   | DEBUG:root:added config for Systems/Node1
+x1000c0s6b0-1                   | INFO:root:CreateManager called
+x1000c0s6b0-1                   | DEBUG:root:added config for Manager/BMC
+x1000c0s6b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s6b0-1                   | DEBUG:root:added config for Node1.HPCNet0
+x1000c0s6b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s6b0-1                   | DEBUG:root:added config for BMC
+x1000c0s6b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s6b0-1                   | DEBUG:root:added config for Node1.ManagementEthernet
+x1000c0s6b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s6b0-1                   | DEBUG:root:added config for FPGA0
+x1000c0s6b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s6b0-1                   | DEBUG:root:added config for Node0.HPCNet0
+x1000c0s6b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s6b0-1                   | DEBUG:root:added config for Node1.BIOS
+x1000c0s6b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s6b0-1                   | DEBUG:root:added config for Bootloader
+x1000c0s6b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s6b0-1                   | DEBUG:root:added config for Node0.BIOS
+x1000c0s6b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s6b0-1                   | DEBUG:root:added config for FPGA1
+x1000c0s6b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s6b0-1                   | DEBUG:root:added config for Recovery
+x1000c0s6b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s6b0-1                   | DEBUG:root:added config for Node0.ManagementEthernet
+x1000c0s6b0-1                   | INFO:root:CreateEventService put called
+x1000c0s6b0-1                   | INFO:root:Using HPE Cray EX redfish event schema
+x1000c0s6b0-1                   | INFO:root:Using HPE Cray EX redfish event schema
+x1000c0s6b0-1                   | DEBUG:root:added config for AccountService/2 - operator
+x1000c0s6b0-1                   | DEBUG:root:added config for AccountService/3 - guest
+x1000c0s6b0-1                   | DEBUG:root:added config for AccountService/1 - root
+x1000c0s6b0-1                   | DEBUG:root:added config for AccountService
+x1000c0s6b0-1                   | DEBUG:root:added config for SessionService
+x1000c0s6b0-1                   | INFO:root:CreateCert called
+x1000c0s6b0-1                   | DEBUG:root:added config for /redfish/v1/Managers/BMC/NetworkProtocol/HTTPS/Certificates/1
+x1000c0s6b0-1                   | INFO:root:CreateNetworkProtocol called
+x1000c0s6b0-1                   | DEBUG:root:added config for BMC/NetworkProtocol
+x1000c0s6b0-1                   |  * Redfish endpoint at localhost:443
+x1000c0s6b0-1                   | EX425
+x1000c0s6b0-1                   |  * Use HTTPS
+x1000c0s6b0-1                   |  * Running in Redfish mode
+x1000c0s6b0-1                   |  * Serving Flask app 'g' (lazy loading)
+x1000c0s6b0-1                   |  * Environment: production
+x1000c0s6b0-1                   |    WARNING: This is a development server. Do not use it in a production deployment.
+x1000c0s6b0-1                   |    Use a production WSGI server instead.
+x1000c0s6b0-1                   |  * Debug mode: off
+x1000c0s6b0-1                   | INFO:werkzeug: * Running on all addresses (0.0.0.0)
+x1000c0s6b0-1                   |    WARNING: This is a development server. Do not use it in a production deployment.
+x1000c0s6b0-1                   |  * Running on https://127.0.0.1:443
+x1000c0s6b0-1                   |  * Running on https://172.18.0.19:443 (Press CTRL+C to quit)
+cray-sls-postgres-1             | ********************************************************************************
+cray-sls-postgres-1             | WARNING: POSTGRES_HOST_AUTH_METHOD has been set to "trust". This will allow
+cray-sls-postgres-1             |          anyone with access to the Postgres port to access your database without
+cray-sls-postgres-1             |          a password, even if POSTGRES_PASSWORD is set. See PostgreSQL
+cray-sls-postgres-1             |          documentation about "trust":
+cray-sls-postgres-1             |          https://www.postgresql.org/docs/current/auth-trust.html
+cray-sls-postgres-1             |          In Docker's default configuration, this is effectively any other
+cray-sls-postgres-1             |          container on the same system.
+cray-sls-postgres-1             | 
+cray-sls-postgres-1             |          It is not recommended to use POSTGRES_HOST_AUTH_METHOD=trust. Replace
+cray-sls-postgres-1             |          it with "-e POSTGRES_PASSWORD=password" instead to set a password in
+cray-sls-postgres-1             |          "docker run".
+cray-sls-postgres-1             | ********************************************************************************
+cray-sls-postgres-1             | The files belonging to this database system will be owned by user "postgres".
+cray-sls-postgres-1             | This user must also own the server process.
+cray-sls-postgres-1             | 
+cray-sls-postgres-1             | The database cluster will be initialized with locale "en_US.utf8".
+cray-sls-postgres-1             | The default database encoding has accordingly been set to "UTF8".
+cray-sls-postgres-1             | The default text search configuration will be set to "english".
+cray-sls-postgres-1             | 
+cray-sls-postgres-1             | Data page checksums are disabled.
+cray-sls-postgres-1             | 
+cray-sls-postgres-1             | fixing permissions on existing directory /var/lib/postgresql/data ... ok
+cray-sls-postgres-1             | creating subdirectories ... ok
+cray-sls-postgres-1             | selecting default max_connections ... 100
+cray-sls-postgres-1             | selecting default shared_buffers ... 128MB
+cray-sls-postgres-1             | selecting default timezone ... UTC
+cray-sls-postgres-1             | selecting dynamic shared memory implementation ... posix
+cray-sls-postgres-1             | creating configuration files ... ok
+cray-sls-postgres-1             | running bootstrap script ... ok
+cray-sls-postgres-1             | sh: locale: not found
+cray-sls-postgres-1             | 2026-12-14 08:24:27.192 UTC [31] WARNING:  no usable system locales were found
+cray-sls-postgres-1             | performing post-bootstrap initialization ... ok
+cray-sls-postgres-1             | syncing data to disk ... ok
+cray-sls-postgres-1             | 
+cray-sls-postgres-1             | Success. You can now start the database server using:
+cray-sls-postgres-1             | 
+cray-sls-postgres-1             |     pg_ctl -D /var/lib/postgresql/data -l logfile start
+cray-sls-postgres-1             | 
+cray-sls-postgres-1             | 
+cray-sls-postgres-1             | WARNING: enabling "trust" authentication for local connections
+cray-sls-postgres-1             | You can change this by editing pg_hba.conf or using the option -A, or
+cray-sls-postgres-1             | --auth-local and --auth-host, the next time you run initdb.
+cray-sls-postgres-1             | waiting for server to start....2026-12-14 08:24:27.890 UTC [37] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+cray-sls-postgres-1             | 2026-12-14 08:24:27.909 UTC [38] LOG:  database system was shut down at 2026-12-14 08:24:27 UTC
+cray-sls-postgres-1             | 2026-12-14 08:24:27.921 UTC [37] LOG:  database system is ready to accept connections
+cray-sls-postgres-1             |  done
+cray-sls-postgres-1             | server started
+cray-power-control-etcd-1       | 2026-12-14 08:24:25.188914 I | pkg/flags: recognized and used environment variable ETCD_ADVERTISE_CLIENT_URLS=http://cray-power-control-etcd:2379
+cray-power-control-etcd-1       | 2026-12-14 08:24:25.189027 I | pkg/flags: recognized and used environment variable ETCD_LISTEN_CLIENT_URLS=http://0.0.0.0:2379
+cray-power-control-etcd-1       | [WARNING] Deprecated '--logger=capnslog' flag is set; use '--logger=zap' flag instead
+cray-power-control-etcd-1       | 2026-12-14 08:24:25.189108 I | etcdmain: etcd Version: 3.4.7
+cray-power-control-etcd-1       | 2026-12-14 08:24:25.189113 I | etcdmain: Git SHA: e694b7bb0
+cray-power-control-etcd-1       | 2026-12-14 08:24:25.189116 I | etcdmain: Go Version: go1.12.17
+cray-power-control-etcd-1       | 2026-12-14 08:24:25.189120 I | etcdmain: Go OS/Arch: linux/amd64
+cray-power-control-etcd-1       | 2026-12-14 08:24:25.189124 I | etcdmain: setting maximum number of CPUs to 4, total number of available CPUs is 4
+cray-power-control-etcd-1       | 2026-12-14 08:24:25.189130 W | etcdmain: no data-dir provided, using default data-dir ./default.etcd
+cray-power-control-etcd-1       | [WARNING] Deprecated '--logger=capnslog' flag is set; use '--logger=zap' flag instead
+cray-power-control-etcd-1       | 2026-12-14 08:24:25.193262 I | embed: name = default
+cray-power-control-etcd-1       | 2026-12-14 08:24:25.193274 I | embed: data dir = default.etcd
+cray-power-control-etcd-1       | 2026-12-14 08:24:25.193278 I | embed: member dir = default.etcd/member
+cray-power-control-etcd-1       | 2026-12-14 08:24:25.193289 I | embed: heartbeat = 100ms
+cray-power-control-etcd-1       | 2026-12-14 08:24:25.193292 I | embed: election = 1000ms
+cray-power-control-etcd-1       | 2026-12-14 08:24:25.193316 I | embed: snapshot count = 100000
+cray-power-control-etcd-1       | 2026-12-14 08:24:25.193325 I | embed: advertise client URLs = http://cray-power-control-etcd:2379
+cray-power-control-etcd-1       | 2026-12-14 08:24:25.205108 I | etcdserver: starting member 8e9e05c52164694d in cluster cdf818194e3a8c32
+cray-power-control-etcd-1       | raft2026/12/14 08:24:25 INFO: 8e9e05c52164694d switched to configuration voters=()
+cray-power-control-etcd-1       | raft2026/12/14 08:24:25 INFO: 8e9e05c52164694d became follower at term 0
+cray-power-control-etcd-1       | raft2026/12/14 08:24:25 INFO: newRaft 8e9e05c52164694d [peers: [], term: 0, commit: 0, applied: 0, lastindex: 0, lastterm: 0]
+cray-power-control-etcd-1       | raft2026/12/14 08:24:25 INFO: 8e9e05c52164694d became follower at term 1
+cray-power-control-etcd-1       | raft2026/12/14 08:24:25 INFO: 8e9e05c52164694d switched to configuration voters=(10276657743932975437)
+cray-power-control-etcd-1       | 2026-12-14 08:24:25.210925 W | auth: simple token is not cryptographically signed
+cray-power-control-etcd-1       | 2026-12-14 08:24:25.217542 I | etcdserver: starting server... [version: 3.4.7, cluster version: to_be_decided]
+cray-power-control-etcd-1       | raft2026/12/14 08:24:25 INFO: 8e9e05c52164694d switched to configuration voters=(10276657743932975437)
+cray-power-control-etcd-1       | 2026-12-14 08:24:25.218628 I | etcdserver/membership: added member 8e9e05c52164694d [http://localhost:2380] to cluster cdf818194e3a8c32
+cray-power-control-etcd-1       | 2026-12-14 08:24:25.219543 I | etcdserver: 8e9e05c52164694d as single-node; fast-forwarding 9 ticks (election ticks 10)
+cray-power-control-etcd-1       | 2026-12-14 08:24:25.229258 I | embed: listening for peers on 127.0.0.1:2380
+cray-power-control-etcd-1       | raft2026/12/14 08:24:25 INFO: 8e9e05c52164694d is starting a new election at term 1
+cray-power-control-etcd-1       | raft2026/12/14 08:24:25 INFO: 8e9e05c52164694d became candidate at term 2
+cray-power-control-etcd-1       | raft2026/12/14 08:24:25 INFO: 8e9e05c52164694d received MsgVoteResp from 8e9e05c52164694d at term 2
+cray-power-control-etcd-1       | raft2026/12/14 08:24:25 INFO: 8e9e05c52164694d became leader at term 2
+cray-power-control-etcd-1       | raft2026/12/14 08:24:25 INFO: raft.node: 8e9e05c52164694d elected leader 8e9e05c52164694d at term 2
+cray-power-control-etcd-1       | 2026-12-14 08:24:25.807801 I | etcdserver: setting up the initial cluster version to 3.4
+cray-power-control-etcd-1       | 2026-12-14 08:24:25.808749 N | etcdserver/membership: set the initial cluster version to 3.4
+cray-power-control-etcd-1       | 2026-12-14 08:24:25.808799 I | etcdserver/api: enabled capabilities for version 3.4
+cray-power-control-etcd-1       | 2026-12-14 08:24:25.810439 I | etcdserver: published {Name:default ClientURLs:[http://cray-power-control-etcd:2379]} to cluster cdf818194e3a8c32
+cray-power-control-etcd-1       | 2026-12-14 08:24:25.810479 I | embed: ready to serve client requests
+cray-power-control-etcd-1       | 2026-12-14 08:24:25.811223 N | embed: serving insecure client requests on [::]:2379, this is strongly discouraged!
+x1000c0s2b1-1                   | INFO:root:Starting update thread
+x1000c0s2b1-1                   | INFO:root:AUTH_CONFIG=root:0EGQWOpUbL:Administrator
+x1000c0s2b1-1                   | DEBUG:root:set_auth_from_env called
+x1000c0s2b1-1                   | DEBUG:root:set_users called
+x1000c0s2b1-1                   | DEBUG:root:Using accounts from env
+x1000c0s2b1-1                   | INFO:root:Mockup folder
+x1000c0s2b1-1                   | INFO:root:Init ResourceDictionary.
+x1000c0s2b1-1                   | INFO:root:Generic init called for type, EX425
+x1000c0s2b1-1                   | INFO:root:CreatePower put called
+x1000c0s2b1-1                   | DEBUG:root:added config for Node1/Controls/NodePowerLimit
+x1000c0s2b1-1                   | INFO:root:CreatePower put called
+x1000c0s2b1-1                   | DEBUG:root:added config for Node0/Controls/NodePowerLimit
+x1000c0s2b1-1                   | INFO:root:Detected power limit schema is HPE Cray EX
+x1000c0s2b1-1                   | INFO:root:CreateComputerSystem called
+x1000c0s2b1-1                   | DEBUG:root:added config for Systems/Node0
+x1000c0s2b1-1                   | INFO:root:CreateComputerSystem called
+x1000c0s2b1-1                   | DEBUG:root:added config for Systems/Node1
+x1000c0s2b1-1                   | INFO:root:CreateManager called
+x1000c0s2b1-1                   | DEBUG:root:added config for Manager/BMC
+x1000c0s2b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s2b1-1                   | DEBUG:root:added config for Node1.HPCNet0
+x1000c0s2b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s2b1-1                   | DEBUG:root:added config for BMC
+x1000c0s2b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s2b1-1                   | DEBUG:root:added config for Node1.ManagementEthernet
+x1000c0s2b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s2b1-1                   | DEBUG:root:added config for FPGA0
+x1000c0s2b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s2b1-1                   | DEBUG:root:added config for Node0.HPCNet0
+x1000c0s2b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s2b1-1                   | DEBUG:root:added config for Node1.BIOS
+x1000c0s2b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s2b1-1                   | DEBUG:root:added config for Bootloader
+x1000c0s2b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s2b1-1                   | DEBUG:root:added config for Node0.BIOS
+x1000c0s2b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s2b1-1                   | DEBUG:root:added config for FPGA1
+x1000c0s2b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s2b1-1                   | DEBUG:root:added config for Recovery
+x1000c0s2b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s2b1-1                   | DEBUG:root:added config for Node0.ManagementEthernet
+x1000c0s2b1-1                   | INFO:root:CreateEventService put called
+x1000c0s2b1-1                   | INFO:root:Using HPE Cray EX redfish event schema
+x1000c0s2b1-1                   | INFO:root:Using HPE Cray EX redfish event schema
+x1000c0s2b1-1                   | DEBUG:root:added config for AccountService/2 - operator
+x1000c0s2b1-1                   | DEBUG:root:added config for AccountService/3 - guest
+x1000c0s2b1-1                   | DEBUG:root:added config for AccountService/1 - root
+x1000c0s2b1-1                   | DEBUG:root:added config for AccountService
+x1000c0s2b1-1                   | DEBUG:root:added config for SessionService
+x1000c0s2b1-1                   | INFO:root:CreateCert called
+x1000c0s2b1-1                   | DEBUG:root:added config for /redfish/v1/Managers/BMC/NetworkProtocol/HTTPS/Certificates/1
+x1000c0s2b1-1                   | INFO:root:CreateNetworkProtocol called
+x1000c0s2b1-1                   | DEBUG:root:added config for BMC/NetworkProtocol
+x1000c0s2b1-1                   |  * Redfish endpoint at localhost:443
+x1000c0s2b1-1                   | EX425
+x1000c0s2b1-1                   |  * Use HTTPS
+x1000c0s2b1-1                   |  * Running in Redfish mode
+x1000c0s2b1-1                   |  * Serving Flask app 'g' (lazy loading)
+x1000c0s2b1-1                   |  * Environment: production
+x1000c0s2b1-1                   |    WARNING: This is a development server. Do not use it in a production deployment.
+x1000c0s2b1-1                   |    Use a production WSGI server instead.
+x1000c0s2b1-1                   |  * Debug mode: off
+x1000c0s2b1-1                   | INFO:werkzeug: * Running on all addresses (0.0.0.0)
+x1000c0s2b1-1                   |    WARNING: This is a development server. Do not use it in a production deployment.
+x1000c0s2b1-1                   |  * Running on https://127.0.0.1:443
+x1000c0s2b1-1                   |  * Running on https://172.18.0.16:443 (Press CTRL+C to quit)
+x3000c0s5b0-1                   | INFO:root:Starting update thread
+x3000c0s5b0-1                   | INFO:root:AUTH_CONFIG=root:0EGQWOpUbL:Administrator
+x3000c0s5b0-1                   | DEBUG:root:set_auth_from_env called
+x3000c0s5b0-1                   | DEBUG:root:set_users called
+x3000c0s5b0-1                   | DEBUG:root:Using accounts from env
+x3000c0s5b0-1                   | INFO:root:Mockup folder
+x3000c0s5b0-1                   | INFO:root:Init ResourceDictionary.
+x3000c0s5b0-1                   | INFO:root:Generic init called for type, DL325
+x3000c0s5b0-1                   | INFO:root:CreatePower put called
+x3000c0s5b0-1                   | DEBUG:root:added config for 1/Power
+x3000c0s5b0-1                   | INFO:root:Detected power limit schema is Generic
+x3000c0s5b0-1                   | INFO:root:CreateComputerSystem called
+x3000c0s5b0-1                   | DEBUG:root:added config for Systems/1
+x3000c0s5b0-1                   | INFO:root:CreateManager called
+x3000c0s5b0-1                   | DEBUG:root:added config for Manager/1
+x3000c0s5b0-1                   | INFO:root:CreateFirmwareTarget put called
+x3000c0s5b0-1                   | DEBUG:root:added config for 1
+x3000c0s5b0-1                   | INFO:root:CreateFirmwareTarget put called
+x3000c0s5b0-1                   | DEBUG:root:added config for 2
+x3000c0s5b0-1                   | INFO:root:CreateFirmwareTarget put called
+x3000c0s5b0-1                   | DEBUG:root:added config for 3
+x3000c0s5b0-1                   | INFO:root:CreateFirmwareTarget put called
+x3000c0s5b0-1                   | DEBUG:root:added config for 4
+x3000c0s5b0-1                   | INFO:root:CreateFirmwareTarget put called
+x3000c0s5b0-1                   | DEBUG:root:added config for 5
+x3000c0s5b0-1                   | INFO:root:CreateFirmwareTarget put called
+x3000c0s5b0-1                   | DEBUG:root:added config for 6
+x3000c0s5b0-1                   | INFO:root:CreateFirmwareTarget put called
+x3000c0s5b0-1                   | DEBUG:root:added config for 7
+x3000c0s5b0-1                   | INFO:root:CreateFirmwareTarget put called
+x3000c0s5b0-1                   | DEBUG:root:added config for 8
+x3000c0s5b0-1                   | INFO:root:CreateFirmwareTarget put called
+x3000c0s5b0-1                   | DEBUG:root:added config for 9
+x3000c0s5b0-1                   | INFO:root:CreateFirmwareTarget put called
+x3000c0s5b0-1                   | DEBUG:root:added config for 10
+x3000c0s5b0-1                   | INFO:root:CreateFirmwareTarget put called
+x3000c0s5b0-1                   | DEBUG:root:added config for 11
+x3000c0s5b0-1                   | INFO:root:CreateFirmwareTarget put called
+x3000c0s5b0-1                   | DEBUG:root:added config for 12
+x3000c0s5b0-1                   | INFO:root:CreateEventService put called
+x3000c0s5b0-1                   | INFO:root:Using Proliant iLO redfish event schema
+x3000c0s5b0-1                   | INFO:root:Using Proliant iLO redfish event schema
+x3000c0s5b0-1                   | DEBUG:root:added config for AccountService/1 - Administrator
+x3000c0s5b0-1                   | DEBUG:root:added config for AccountService/2 - root
+x3000c0s5b0-1                   | DEBUG:root:added config for AccountService
+x3000c0s5b0-1                   | DEBUG:root:added config for SessionService
+x3000c0s5b0-1                   | INFO:root:CreateNetworkProtocol called
+x3000c0s5b0-1                   | DEBUG:root:added config for 1/NetworkProtocol
+x3000c0s5b0-1                   |  * Redfish endpoint at localhost:443
+x3000c0s5b0-1                   | DL325
+x3000c0s5b0-1                   |  * Use HTTPS
+x3000c0s5b0-1                   |  * Running in Redfish mode
+x3000c0s5b0-1                   |  * Serving Flask app 'g' (lazy loading)
+x3000c0s5b0-1                   |  * Environment: production
+x3000c0s5b0-1                   |    WARNING: This is a development server. Do not use it in a production deployment.
+x3000c0s5b0-1                   |    Use a production WSGI server instead.
+x3000c0s5b0-1                   |  * Debug mode: off
+x3000c0s5b0-1                   | INFO:werkzeug: * Running on all addresses (0.0.0.0)
+x3000c0s5b0-1                   |    WARNING: This is a development server. Do not use it in a production deployment.
+x3000c0s5b0-1                   |  * Running on https://127.0.0.1:443
+x3000c0s5b0-1                   |  * Running on https://172.18.0.14:443 (Press CTRL+C to quit)
+cray-hbtd-etcd-1                | 2026-12-14 08:24:26.537447 I | pkg/flags: recognized and used environment variable ETCD_ADVERTISE_CLIENT_URLS=http://cray-hbtd-etcd:2379
+cray-hbtd-etcd-1                | 2026-12-14 08:24:26.537537 I | pkg/flags: recognized and used environment variable ETCD_LISTEN_CLIENT_URLS=http://0.0.0.0:2379
+cray-hbtd-etcd-1                | [WARNING] Deprecated '--logger=capnslog' flag is set; use '--logger=zap' flag instead
+cray-hbtd-etcd-1                | 2026-12-14 08:24:26.537597 I | etcdmain: etcd Version: 3.4.7
+cray-hbtd-etcd-1                | 2026-12-14 08:24:26.537601 I | etcdmain: Git SHA: e694b7bb0
+cray-hbtd-etcd-1                | 2026-12-14 08:24:26.537604 I | etcdmain: Go Version: go1.12.17
+cray-hbtd-etcd-1                | 2026-12-14 08:24:26.537608 I | etcdmain: Go OS/Arch: linux/amd64
+cray-hbtd-etcd-1                | 2026-12-14 08:24:26.537612 I | etcdmain: setting maximum number of CPUs to 4, total number of available CPUs is 4
+cray-hbtd-etcd-1                | 2026-12-14 08:24:26.537619 W | etcdmain: no data-dir provided, using default data-dir ./default.etcd
+cray-hbtd-etcd-1                | [WARNING] Deprecated '--logger=capnslog' flag is set; use '--logger=zap' flag instead
+cray-hbtd-etcd-1                | 2026-12-14 08:24:26.539978 I | embed: name = default
+cray-hbtd-etcd-1                | 2026-12-14 08:24:26.539991 I | embed: data dir = default.etcd
+cray-hbtd-etcd-1                | 2026-12-14 08:24:26.539995 I | embed: member dir = default.etcd/member
+cray-hbtd-etcd-1                | 2026-12-14 08:24:26.540000 I | embed: heartbeat = 100ms
+cray-hbtd-etcd-1                | 2026-12-14 08:24:26.540003 I | embed: election = 1000ms
+cray-hbtd-etcd-1                | 2026-12-14 08:24:26.540007 I | embed: snapshot count = 100000
+cray-hbtd-etcd-1                | 2026-12-14 08:24:26.540016 I | embed: advertise client URLs = http://cray-hbtd-etcd:2379
+cray-hbtd-etcd-1                | 2026-12-14 08:24:26.546508 I | etcdserver: starting member 8e9e05c52164694d in cluster cdf818194e3a8c32
+cray-hbtd-etcd-1                | raft2026/12/14 08:24:26 INFO: 8e9e05c52164694d switched to configuration voters=()
+cray-hbtd-etcd-1                | raft2026/12/14 08:24:26 INFO: 8e9e05c52164694d became follower at term 0
+cray-hbtd-etcd-1                | raft2026/12/14 08:24:26 INFO: newRaft 8e9e05c52164694d [peers: [], term: 0, commit: 0, applied: 0, lastindex: 0, lastterm: 0]
+cray-hbtd-etcd-1                | raft2026/12/14 08:24:26 INFO: 8e9e05c52164694d became follower at term 1
+cray-hbtd-etcd-1                | raft2026/12/14 08:24:26 INFO: 8e9e05c52164694d switched to configuration voters=(10276657743932975437)
+cray-hbtd-etcd-1                | 2026-12-14 08:24:26.552296 W | auth: simple token is not cryptographically signed
+cray-hbtd-etcd-1                | 2026-12-14 08:24:26.554527 I | etcdserver: starting server... [version: 3.4.7, cluster version: to_be_decided]
+cray-hbtd-etcd-1                | 2026-12-14 08:24:26.560538 I | etcdserver: 8e9e05c52164694d as single-node; fast-forwarding 9 ticks (election ticks 10)
+cray-hbtd-etcd-1                | 2026-12-14 08:24:26.565277 I | embed: listening for peers on 127.0.0.1:2380
+cray-hbtd-etcd-1                | raft2026/12/14 08:24:26 INFO: 8e9e05c52164694d switched to configuration voters=(10276657743932975437)
+cray-hbtd-etcd-1                | 2026-12-14 08:24:26.567629 I | etcdserver/membership: added member 8e9e05c52164694d [http://localhost:2380] to cluster cdf818194e3a8c32
+cray-hbtd-etcd-1                | raft2026/12/14 08:24:27 INFO: 8e9e05c52164694d is starting a new election at term 1
+cray-hbtd-etcd-1                | raft2026/12/14 08:24:27 INFO: 8e9e05c52164694d became candidate at term 2
+cray-hbtd-etcd-1                | raft2026/12/14 08:24:27 INFO: 8e9e05c52164694d received MsgVoteResp from 8e9e05c52164694d at term 2
+cray-hbtd-etcd-1                | raft2026/12/14 08:24:27 INFO: 8e9e05c52164694d became leader at term 2
+cray-hbtd-etcd-1                | raft2026/12/14 08:24:27 INFO: raft.node: 8e9e05c52164694d elected leader 8e9e05c52164694d at term 2
+cray-hbtd-etcd-1                | 2026-12-14 08:24:27.149237 I | etcdserver: setting up the initial cluster version to 3.4
+cray-hbtd-etcd-1                | 2026-12-14 08:24:27.149791 N | etcdserver/membership: set the initial cluster version to 3.4
+cray-hbtd-etcd-1                | 2026-12-14 08:24:27.149855 I | etcdserver/api: enabled capabilities for version 3.4
+cray-hbtd-etcd-1                | 2026-12-14 08:24:27.149880 I | etcdserver: published {Name:default ClientURLs:[http://cray-hbtd-etcd:2379]} to cluster cdf818194e3a8c32
+cray-hbtd-etcd-1                | 2026-12-14 08:24:27.150083 I | embed: ready to serve client requests
+cray-hbtd-etcd-1                | 2026-12-14 08:24:27.151411 N | embed: serving insecure client requests on [::]:2379, this is strongly discouraged!
+cray-power-control-1            | time="2026-12-14T08:24:26Z" level=info msg="Setting log level to: TRACE\n"
+cray-power-control-1            | time="2026-12-14T08:24:26Z" level=error
+cray-power-control-1            | time="2026-12-14T08:24:26Z" level=info msg="Service/Instance name: 43e9766f6cd8"
+cray-power-control-1            | time="2026-12-14T08:24:26Z" level=info msg="SMS Server: http://cray-smd:27779"
+cray-power-control-1            | time="2026-12-14T08:24:26Z" level=info msg="HSM Lock Enabled: true"
+cray-power-control-1            | time="2026-12-14T08:24:26Z" level=info msg="Vault Enabled: true"
+cray-power-control-1            | time="2026-12-14T08:24:26Z" level=info msg="Max Completed Records: 20000"
+cray-power-control-1            | time="2026-12-14T08:24:26Z" level=info msg="Completed Record Expire Time: 1440"
+cray-power-control-1            | time="2026-12-14T08:24:26Z" level=info msg="Using TRS_IMPLEMENTATION: LOCAL" func=main.main file="/go/src/github.com/Cray-HPE/hms-power-control/cmd/hms-power-control/main.go:209"
+cray-power-control-1            | time="2026-12-14T08:24:26Z" level=trace msg="Init() successful" func="github.com/Cray-HPE/hms-power-control/vendor/github.com/Cray-HPE/hms-trs-app-api/v3/pkg/trs_http_api.(*TRSHTTPLocal).Init" file="/go/src/github.com/Cray-HPE/hms-power-control/vendor/github.com/Cray-HPE/hms-trs-app-api/v3/pkg/trs_http_api/trshttp_local.go:83"
+cray-power-control-1            | time="2026-12-14T08:24:26Z" level=trace msg="Init() successful" func="github.com/Cray-HPE/hms-power-control/vendor/github.com/Cray-HPE/hms-trs-app-api/v3/pkg/trs_http_api.(*TRSHTTPLocal).Init" file="/go/src/github.com/Cray-HPE/hms-power-control/vendor/github.com/Cray-HPE/hms-trs-app-api/v3/pkg/trs_http_api/trshttp_local.go:83"
+cray-power-control-1            | time="2026-12-14T08:24:26Z" level=warning msg="CA URI is empty, creating non-cert validated HTTPS transport."
+cray-power-control-1            | time="2026-12-14T08:24:26Z" level=warning msg="CA URI is empty, creating non-cert validated HTTPS transport."
+cray-power-control-1            | time="2026-12-14T08:24:26Z" level=info msg="Storage Provider: ETCD" func=main.main file="/go/src/github.com/Cray-HPE/hms-power-control/cmd/hms-power-control/main.go:273"
+cray-power-control-1            | time="2026-12-14T08:24:26Z" level=info msg="Distributed Lock Provider: ETCD" func=main.main file="/go/src/github.com/Cray-HPE/hms-power-control/cmd/hms-power-control/main.go:276"
+cray-power-control-1            | time="2026-12-14T08:24:26Z" level=info msg="ETCD storage maximum settings, disable_size_checks: false, page_size: 5000, message_len: 130, object_size: 1570000" func="github.com/Cray-HPE/hms-power-control/internal/storage.(*ETCDStorage).Init" file="/go/src/github.com/Cray-HPE/hms-power-control/internal/storage/storage_etcd_impl.go:181"
+cray-power-control-1            | time="2026-12-14T08:24:26Z" level=info msg="http://cray-power-control-etcd:2379" func="github.com/Cray-HPE/hms-power-control/internal/storage.(*ETCDStorage).Init" file="/go/src/github.com/Cray-HPE/hms-power-control/internal/storage/storage_etcd_impl.go:198"
+cray-power-control-1            | time="2026-12-14T08:24:26Z" level=info msg="ETCD connection succeeded." func="github.com/Cray-HPE/hms-power-control/internal/storage.(*ETCDStorage).Init" file="/go/src/github.com/Cray-HPE/hms-power-control/internal/storage/storage_etcd_impl.go:207"
+cray-power-control-1            | time="2026-12-14T08:24:26Z" level=info msg="http://cray-power-control-etcd:2379" func="github.com/Cray-HPE/hms-power-control/internal/storage.(*ETCDLockProvider).Init" file="/go/src/github.com/Cray-HPE/hms-power-control/internal/storage/distlock_etcd_impl.go:76"
+cray-power-control-1            | time="2026-12-14T08:24:26Z" level=info msg="ETCD connection succeeded." func="github.com/Cray-HPE/hms-power-control/internal/storage.(*ETCDLockProvider).Init" file="/go/src/github.com/Cray-HPE/hms-power-control/internal/storage/distlock_etcd_impl.go:85"
+cray-power-control-1            | time="2026-12-14T08:24:27Z" level=info msg="Connected to Vault." func="github.com/Cray-HPE/hms-power-control/internal/credstore.(*VAULTv0).Init" file="/go/src/github.com/Cray-HPE/hms-power-control/internal/credstore/credstore.go:51"
+cray-power-control-1            | time="2026-12-14T08:24:27Z" level=debug msg="Starting records reaper." func=github.com/Cray-HPE/hms-power-control/internal/domain.StartRecordsReaper.func1 file="/go/src/github.com/Cray-HPE/hms-power-control/internal/domain/globals.go:98"
+cray-power-control-1            | time="2026-12-14T08:24:27Z" level=info msg="NOT starting control loop" func=main.main file="/go/src/github.com/Cray-HPE/hms-power-control/cmd/hms-power-control/main.go:515"
+cray-power-control-1            | time="2026-12-14T08:24:27Z" level=info msg="**RUNNING -- Listening on 28007" func=main.doRest file="/go/src/github.com/Cray-HPE/hms-power-control/cmd/hms-power-control/main.go:533"
+cray-power-control-1            | time="2026-12-14T08:24:27Z" level=info msg="REST collection server started on port 28007" func=main.doRest file="/go/src/github.com/Cray-HPE/hms-power-control/cmd/hms-power-control/main.go:549"
+x1000c0s2b0-1                   | INFO:root:Starting update thread
+x1000c0s2b0-1                   | INFO:root:AUTH_CONFIG=root:0EGQWOpUbL:Administrator
+x1000c0s2b0-1                   | DEBUG:root:set_auth_from_env called
+x1000c0s2b0-1                   | DEBUG:root:set_users called
+x1000c0s2b0-1                   | DEBUG:root:Using accounts from env
+x1000c0s2b0-1                   | INFO:root:Mockup folder
+x1000c0s2b0-1                   | INFO:root:Init ResourceDictionary.
+x1000c0s2b0-1                   | INFO:root:Generic init called for type, EX425
+x1000c0s2b0-1                   | INFO:root:CreatePower put called
+x1000c0s2b0-1                   | DEBUG:root:added config for Node1/Controls/NodePowerLimit
+x1000c0s2b0-1                   | INFO:root:CreatePower put called
+x1000c0s2b0-1                   | DEBUG:root:added config for Node0/Controls/NodePowerLimit
+x1000c0s2b0-1                   | INFO:root:Detected power limit schema is HPE Cray EX
+x1000c0s2b0-1                   | INFO:root:CreateComputerSystem called
+x1000c0s2b0-1                   | DEBUG:root:added config for Systems/Node0
+x1000c0s2b0-1                   | INFO:root:CreateComputerSystem called
+x1000c0s2b0-1                   | DEBUG:root:added config for Systems/Node1
+x1000c0s2b0-1                   | INFO:root:CreateManager called
+x1000c0s2b0-1                   | DEBUG:root:added config for Manager/BMC
+x1000c0s2b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s2b0-1                   | DEBUG:root:added config for Node1.HPCNet0
+x1000c0s2b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s2b0-1                   | DEBUG:root:added config for BMC
+x1000c0s2b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s2b0-1                   | DEBUG:root:added config for Node1.ManagementEthernet
+x1000c0s2b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s2b0-1                   | DEBUG:root:added config for FPGA0
+x1000c0s7b1-1                   | INFO:root:Starting update thread
+x1000c0s7b1-1                   | INFO:root:AUTH_CONFIG=root:0EGQWOpUbL:Administrator
+x1000c0s7b1-1                   | DEBUG:root:set_auth_from_env called
+x1000c0s7b1-1                   | DEBUG:root:set_users called
+vault-1                         | ==> Vault server configuration:
+x1000c0s7b1-1                   | DEBUG:root:Using accounts from env
+x1000c0s7b1-1                   | INFO:root:Mockup folder
+x1000c0s7b1-1                   | INFO:root:Init ResourceDictionary.
+x1000c0s7b1-1                   | INFO:root:Generic init called for type, EX425
+x1000c0s7b1-1                   | INFO:root:CreatePower put called
+x1000c0s7b1-1                   | DEBUG:root:added config for Node1/Controls/NodePowerLimit
+x1000c0s7b1-1                   | INFO:root:CreatePower put called
+x1000c0s7b1-1                   | DEBUG:root:added config for Node0/Controls/NodePowerLimit
+x1000c0s7b1-1                   | INFO:root:Detected power limit schema is HPE Cray EX
+x1000c0s7b1-1                   | INFO:root:CreateComputerSystem called
+vault-1                         | 
+vault-1                         |              Api Address: http://0.0.0.0:8200
+vault-1                         |                      Cgo: disabled
+vault-1                         |          Cluster Address: https://0.0.0.0:8201
+vault-1                         |               Go Version: go1.14.7
+vault-1                         |               Listener 1: tcp (addr: "0.0.0.0:8200", cluster address: "0.0.0.0:8201", max_request_duration: "1m30s", max_request_size: "33554432", tls: "disabled")
+vault-1                         |                Log Level: info
+vault-1                         |                    Mlock: supported: true, enabled: false
+vault-1                         |            Recovery Mode: false
+vault-1                         |                  Storage: inmem
+vault-1                         |                  Version: Vault v1.5.5
+vault-1                         |              Version Sha: f5d1ddb3750e7c28e25036e1ef26a4c02379fc01
+vault-1                         | 
+vault-1                         | WARNING! dev mode is enabled! In this mode, Vault runs entirely in-memory
+vault-1                         | and starts unsealed with a single unseal key. The root token is already
+vault-1                         | authenticated to the CLI, so you can immediately begin using Vault.
+vault-1                         | 
+vault-1                         | You may need to set the following environment variable:
+vault-1                         | 
+vault-1                         |     $ export VAULT_ADDR='http://0.0.0.0:8200'
+vault-1                         | 
+vault-1                         | The unseal key and root token are displayed below in case you want to
+vault-1                         | seal/unseal the Vault or re-authenticate.
+vault-1                         | 
+vault-1                         | Unseal Key: gWB+uU1UkFWf10EDQP+ujaPZE845zhoIIgqItpJFYNk=
+vault-1                         | Root Token: hms
+vault-1                         | 
+vault-1                         | Development mode should NOT be used in production installations!
+vault-1                         | 
+x1000c0s7b0-1                   | INFO:root:Starting update thread
+x1000c0s7b1-1                   | DEBUG:root:added config for Systems/Node0
+x1000c0s7b1-1                   | INFO:root:CreateComputerSystem called
+x1000c0s7b1-1                   | DEBUG:root:added config for Systems/Node1
+x1000c0s7b1-1                   | INFO:root:CreateManager called
+x1000c0s7b1-1                   | DEBUG:root:added config for Manager/BMC
+x1000c0s7b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s7b1-1                   | DEBUG:root:added config for Node1.HPCNet0
+x1000c0s7b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s7b1-1                   | DEBUG:root:added config for BMC
+x1000c0s7b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s7b1-1                   | DEBUG:root:added config for Node1.ManagementEthernet
+x1000c0s7b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s7b1-1                   | DEBUG:root:added config for FPGA0
+x1000c0s7b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s7b1-1                   | DEBUG:root:added config for Node0.HPCNet0
+x1000c0s7b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s7b1-1                   | DEBUG:root:added config for Node1.BIOS
+x1000c0s7b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s7b1-1                   | DEBUG:root:added config for Bootloader
+x1000c0s7b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s7b1-1                   | DEBUG:root:added config for Node0.BIOS
+x1000c0s7b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s7b1-1                   | DEBUG:root:added config for FPGA1
+x1000c0s7b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s7b1-1                   | DEBUG:root:added config for Recovery
+x1000c0s7b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s7b1-1                   | DEBUG:root:added config for Node0.ManagementEthernet
+x1000c0s7b1-1                   | INFO:root:CreateEventService put called
+x1000c0s7b1-1                   | INFO:root:Using HPE Cray EX redfish event schema
+x1000c0s7b1-1                   | INFO:root:Using HPE Cray EX redfish event schema
+x1000c0s7b1-1                   | DEBUG:root:added config for AccountService/2 - operator
+x1000c0s7b1-1                   | DEBUG:root:added config for AccountService/3 - guest
+x1000c0s7b1-1                   | DEBUG:root:added config for AccountService/1 - root
+x1000c0s7b1-1                   | DEBUG:root:added config for AccountService
+x1000c0s7b1-1                   | DEBUG:root:added config for SessionService
+x1000c0s7b1-1                   | INFO:root:CreateCert called
+x1000c0s7b1-1                   | DEBUG:root:added config for /redfish/v1/Managers/BMC/NetworkProtocol/HTTPS/Certificates/1
+x1000c0s7b1-1                   | INFO:root:CreateNetworkProtocol called
+x1000c0s7b1-1                   | DEBUG:root:added config for BMC/NetworkProtocol
+x1000c0s7b1-1                   |  * Redfish endpoint at localhost:443
+x1000c0s7b1-1                   | EX425
+x1000c0s7b1-1                   |  * Use HTTPS
+x1000c0s7b1-1                   |  * Running in Redfish mode
+x1000c0s7b1-1                   |  * Serving Flask app 'g' (lazy loading)
+x1000c0s7b1-1                   |  * Environment: production
+x1000c0s7b1-1                   |    WARNING: This is a development server. Do not use it in a production deployment.
+x1000c0s7b1-1                   |    Use a production WSGI server instead.
+x1000c0s7b1-1                   |  * Debug mode: off
+x1000c0s7b1-1                   | INFO:werkzeug: * Running on all addresses (0.0.0.0)
+x1000c0s7b1-1                   |    WARNING: This is a development server. Do not use it in a production deployment.
+x1000c0s7b1-1                   |  * Running on https://127.0.0.1:443
+x1000c0s7b1-1                   |  * Running on https://172.18.0.12:443 (Press CTRL+C to quit)
+x1000c0s7b0-1                   | INFO:root:AUTH_CONFIG=root:0EGQWOpUbL:Administrator
+api-gateway-1                   | /docker-entrypoint.sh: /docker-entrypoint.d/ is not empty, will attempt to perform configuration
+vault-1                         | 2026-12-14T08:24:26.485Z [INFO]  proxy environment: http_proxy= https_proxy= no_proxy=
+vault-1                         | 2026-12-14T08:24:26.485Z [WARN]  no `api_addr` value specified in config or in VAULT_API_ADDR; falling back to detection if possible, but this value should be manually set
+vault-1                         | 2026-12-14T08:24:26.486Z [INFO]  core: security barrier not initialized
+vault-1                         | 2026-12-14T08:24:26.486Z [INFO]  core: security barrier initialized: stored=1 shares=1 threshold=1
+vault-1                         | 2026-12-14T08:24:26.488Z [INFO]  core: post-unseal setup starting
+cray-capmc-1                    | 2026/12/14 08:24:25 capmcd.go:413: Service name/instance: '10a85cb2ceca'
+cray-capmc-1                    | 2026/12/14 08:24:25 config.go:72: Info: Reading config from: /usr/local/etc/capmc-service/default/config.toml
+cray-capmc-1                    | 2026/12/14 08:24:25 config.go:105: Info: /usr/local/etc/capmc-service/default/config.toml: config values override defaults
+cray-capmc-1                    | 2026/12/14 08:24:25 capmcd.go:418: Configuration loaded:
+cray-capmc-1                    | 2026/12/14 08:24:25 capmcd.go:419: 	Max workers: 1000
+cray-capmc-1                    | 2026/12/14 08:24:25 capmcd.go:420: 	On unsupported action: simulate
+cray-capmc-1                    | 2026/12/14 08:24:25 capmcd.go:421: 	Reinit seq: [Off ForceOff Restart ForceRestart On ForceOn NMI]
+cray-capmc-1                    | 2026/12/14 08:24:25 capmcd.go:422: 	Wait for off retries: 60
+cray-capmc-1                    | 2026/12/14 08:24:25 capmcd.go:423: 	Wait for off sleep: 15
+cray-capmc-1                    | 2026/12/14 08:24:25 capmcd.go:435: Starting on host: 10a85cb2ceca
+cray-capmc-1                    | 2026/12/14 08:24:25 capmcd.go:456: Info: hardware state manager (HSM) --> http://cray-smd:27779
+cray-capmc-1                    | 2026/12/14 08:24:25 capmcd.go:485: Info: power control service (PCS) --> http://cray-power-control:28007
+cray-capmc-1                    | 2026/12/14 08:24:25 capmcd.go:517: CAPMC serivce starting (debug=false)
+cray-capmc-1                    | 2026/12/14 08:24:25 capmcd.go:565: INFO: Creating inter-service HTTP transport (not TLS validated).
+cray-capmc-1                    | time="2026-12-14T08:24:25Z" level=warning msg="CA URI is empty, creating non-cert validated HTTPS transport."
+cray-capmc-1                    | 2026/12/14 08:24:25 capmcd.go:540: Info: Connecting to secure store (Vault)...
+cray-capmc-1                    | 2026/12/14 08:24:25 capmcd.go:583: Info: Creating Redfish secure HTTP client transports...
+cray-capmc-1                    | 2026/12/14 08:24:25 capmcd.go:336: INFO: Creating non-validated Redfish HTTP transport (no CA bundle)
+cray-capmc-1                    | time="2026-12-14T08:24:25Z" level=warning msg="CA URI is empty, creating non-cert validated HTTPS transport."
+cray-capmc-1                    | 2026/12/14 08:24:25 capmcd.go:357: INFO: CA bundle URI is empty, no CA bundle watcher registered.
+cray-capmc-1                    | 2026/12/14 08:24:25 capmcd.go:586: Info: Success creating Redfish HTTP clients.
+cray-capmc-1                    | 2026/12/14 08:24:25 capmcd.go:633: Info: CAPMC API listening on: 0.0.0.0:27777
+cray-capmc-1                    | 2026/12/14 08:24:27 capmcd.go:546: Info: Connection to secure store (Vault) succeeded
+x1000c0s4b0-1                   | INFO:root:Starting update thread
+x1000c0s4b0-1                   | INFO:root:AUTH_CONFIG=root:0EGQWOpUbL:Administrator
+x1000c0s4b0-1                   | DEBUG:root:set_auth_from_env called
+x1000c0s4b0-1                   | DEBUG:root:set_users called
+x1000c0s4b0-1                   | DEBUG:root:Using accounts from env
+x1000c0s4b0-1                   | INFO:root:Mockup folder
+x1000c0s4b0-1                   | INFO:root:Init ResourceDictionary.
+x1000c0s4b0-1                   | INFO:root:Generic init called for type, EX425
+x1000c0s4b0-1                   | INFO:root:CreatePower put called
+x1000c0s4b0-1                   | DEBUG:root:added config for Node1/Controls/NodePowerLimit
+x1000c0s4b0-1                   | INFO:root:CreatePower put called
+x1000c0s4b0-1                   | DEBUG:root:added config for Node0/Controls/NodePowerLimit
+x1000c0s4b0-1                   | INFO:root:Detected power limit schema is HPE Cray EX
+x1000c0s4b0-1                   | INFO:root:CreateComputerSystem called
+x1000c0s4b0-1                   | DEBUG:root:added config for Systems/Node0
+x1000c0s4b0-1                   | INFO:root:CreateComputerSystem called
+x1000c0s4b0-1                   | DEBUG:root:added config for Systems/Node1
+x1000c0s4b0-1                   | INFO:root:CreateManager called
+x1000c0s4b0-1                   | DEBUG:root:added config for Manager/BMC
+x1000c0s4b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s4b0-1                   | DEBUG:root:added config for Node1.HPCNet0
+x1000c0s4b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s4b0-1                   | DEBUG:root:added config for BMC
+x1000c0s4b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s4b0-1                   | DEBUG:root:added config for Node1.ManagementEthernet
+x1000c0s4b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s4b0-1                   | DEBUG:root:added config for FPGA0
+x1000c0s4b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s4b0-1                   | DEBUG:root:added config for Node0.HPCNet0
+x1000c0s4b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s4b0-1                   | DEBUG:root:added config for Node1.BIOS
+x1000c0s4b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s4b0-1                   | DEBUG:root:added config for Bootloader
+x1000c0s4b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s4b0-1                   | DEBUG:root:added config for Node0.BIOS
+x1000c0s4b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s4b0-1                   | DEBUG:root:added config for FPGA1
+x1000c0s4b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s4b0-1                   | DEBUG:root:added config for Recovery
+x1000c0s4b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s4b0-1                   | DEBUG:root:added config for Node0.ManagementEthernet
+x1000c0s4b0-1                   | INFO:root:CreateEventService put called
+x1000c0s4b0-1                   | INFO:root:Using HPE Cray EX redfish event schema
+x1000c0s4b0-1                   | INFO:root:Using HPE Cray EX redfish event schema
+x1000c0s4b0-1                   | DEBUG:root:added config for AccountService/2 - operator
+x1000c0s4b0-1                   | DEBUG:root:added config for AccountService/3 - guest
+x1000c0s4b0-1                   | DEBUG:root:added config for AccountService/1 - root
+x1000c0s4b0-1                   | DEBUG:root:added config for AccountService
+x1000c0s4b0-1                   | DEBUG:root:added config for SessionService
+x1000c0s4b0-1                   | INFO:root:CreateCert called
+x1000c0s4b0-1                   | DEBUG:root:added config for /redfish/v1/Managers/BMC/NetworkProtocol/HTTPS/Certificates/1
+x1000c0s4b0-1                   | INFO:root:CreateNetworkProtocol called
+x1000c0s4b0-1                   | DEBUG:root:added config for BMC/NetworkProtocol
+x1000c0s4b0-1                   |  * Redfish endpoint at localhost:443
+x1000c0s4b0-1                   | EX425
+x1000c0s4b0-1                   |  * Use HTTPS
+x1000c0s4b0-1                   |  * Running in Redfish mode
+x1000c0s4b0-1                   |  * Serving Flask app 'g' (lazy loading)
+x1000c0s4b0-1                   |  * Environment: production
+x1000c0s4b0-1                   |    WARNING: This is a development server. Do not use it in a production deployment.
+x1000c0s4b0-1                   |    Use a production WSGI server instead.
+x1000c0s4b0-1                   |  * Debug mode: off
+x1000c0s4b0-1                   | INFO:werkzeug: * Running on all addresses (0.0.0.0)
+x1000c0s4b0-1                   |    WARNING: This is a development server. Do not use it in a production deployment.
+x1000c0s4b0-1                   |  * Running on https://127.0.0.1:443
+x1000c0s4b0-1                   |  * Running on https://172.18.0.8:443 (Press CTRL+C to quit)
+vault-1                         | 2026-12-14T08:24:26.508Z [INFO]  core: loaded wrapping token key
+vault-1                         | 2026-12-14T08:24:26.508Z [INFO]  core: successfully setup plugin catalog: plugin-directory=
+vault-1                         | 2026-12-14T08:24:26.508Z [INFO]  core: no mounts; adding default mount table
+vault-1                         | 2026-12-14T08:24:26.515Z [INFO]  core: successfully mounted backend: type=cubbyhole path=cubbyhole/
+vault-1                         | 2026-12-14T08:24:26.515Z [INFO]  core: successfully mounted backend: type=system path=sys/
+vault-1                         | 2026-12-14T08:24:26.519Z [INFO]  core: successfully mounted backend: type=identity path=identity/
+vault-1                         | 2026-12-14T08:24:26.520Z [INFO]  core: successfully enabled credential backend: type=token path=token/
+vault-1                         | 2026-12-14T08:24:26.523Z [INFO]  core: restoring leases
+vault-1                         | 2026-12-14T08:24:26.523Z [INFO]  rollback: starting rollback manager
+vault-1                         | 2026-12-14T08:24:26.524Z [INFO]  identity: entities restored
+vault-1                         | 2026-12-14T08:24:26.524Z [INFO]  identity: groups restored
+vault-1                         | 2026-12-14T08:24:26.524Z [INFO]  expiration: lease restore complete
+vault-1                         | 2026-12-14T08:24:26.524Z [INFO]  core: post-unseal setup complete
+vault-1                         | 2026-12-14T08:24:26.524Z [INFO]  core: root token generated
+vault-1                         | 2026-12-14T08:24:26.524Z [INFO]  core: pre-seal teardown starting
+vault-1                         | 2026-12-14T08:24:26.524Z [INFO]  rollback: stopping rollback manager
+vault-1                         | 2026-12-14T08:24:26.524Z [INFO]  core: pre-seal teardown complete
+vault-1                         | 2026-12-14T08:24:26.525Z [INFO]  core.cluster-listener.tcp: starting listener: listener_address=0.0.0.0:8201
+vault-1                         | 2026-12-14T08:24:26.525Z [INFO]  core.cluster-listener: serving cluster requests: cluster_listen_address=[::]:8201
+vault-1                         | 2026-12-14T08:24:26.525Z [INFO]  core: post-unseal setup starting
+vault-1                         | 2026-12-14T08:24:26.525Z [INFO]  core: loaded wrapping token key
+vault-1                         | 2026-12-14T08:24:26.525Z [INFO]  core: successfully setup plugin catalog: plugin-directory=
+vault-1                         | 2026-12-14T08:24:26.526Z [INFO]  core: successfully mounted backend: type=system path=sys/
+vault-1                         | 2026-12-14T08:24:26.526Z [INFO]  core: successfully mounted backend: type=identity path=identity/
+vault-1                         | 2026-12-14T08:24:26.526Z [INFO]  core: successfully mounted backend: type=cubbyhole path=cubbyhole/
+vault-1                         | 2026-12-14T08:24:26.527Z [INFO]  core: successfully enabled credential backend: type=token path=token/
+vault-1                         | 2026-12-14T08:24:26.527Z [INFO]  core: restoring leases
+vault-1                         | 2026-12-14T08:24:26.527Z [INFO]  rollback: starting rollback manager
+vault-1                         | 2026-12-14T08:24:26.527Z [INFO]  identity: entities restored
+vault-1                         | 2026-12-14T08:24:26.527Z [INFO]  identity: groups restored
+vault-1                         | 2026-12-14T08:24:26.527Z [INFO]  core: post-unseal setup complete
+vault-1                         | 2026-12-14T08:24:26.527Z [INFO]  core: vault is unsealed
+vault-1                         | 2026-12-14T08:24:26.527Z [INFO]  expiration: lease restore complete
+vault-1                         | 2026-12-14T08:24:26.531Z [INFO]  expiration: revoked lease: lease_id=auth/token/root/h134e14adbc60b7c101c101c99fd0fb6a9618b8518884c2baa34b080799341fdd
+vault-1                         | 2026-12-14T08:24:26.537Z [INFO]  core: successful mount: namespace= path=secret/ type=kv
+vault-1                         | ==> Vault server started! Log data will stream in below:
+vault-1                         | 
+vault-1                         | 2026-12-14T08:24:26.547Z [INFO]  secrets.kv.kv_ca338346: collecting keys to upgrade
+vault-1                         | 2026-12-14T08:24:26.547Z [INFO]  secrets.kv.kv_ca338346: done collecting keys: num_keys=1
+vault-1                         | 2026-12-14T08:24:26.547Z [INFO]  secrets.kv.kv_ca338346: upgrading keys finished
+x1000c0s2b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s2b0-1                   | DEBUG:root:added config for Node0.HPCNet0
+x1000c0s2b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s2b0-1                   | DEBUG:root:added config for Node1.BIOS
+x1000c0s2b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s2b0-1                   | DEBUG:root:added config for Bootloader
+x1000c0s2b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s2b0-1                   | DEBUG:root:added config for Node0.BIOS
+x1000c0s2b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s2b0-1                   | DEBUG:root:added config for FPGA1
+x1000c0s2b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s2b0-1                   | DEBUG:root:added config for Recovery
+x1000c0s2b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s2b0-1                   | DEBUG:root:added config for Node0.ManagementEthernet
+x1000c0s2b0-1                   | INFO:root:CreateEventService put called
+x1000c0s2b0-1                   | INFO:root:Using HPE Cray EX redfish event schema
+x1000c0s2b0-1                   | INFO:root:Using HPE Cray EX redfish event schema
+x1000c0s2b0-1                   | DEBUG:root:added config for AccountService/2 - operator
+x1000c0s2b0-1                   | DEBUG:root:added config for AccountService/3 - guest
+x1000c0s2b0-1                   | DEBUG:root:added config for AccountService/1 - root
+x1000c0s2b0-1                   | DEBUG:root:added config for AccountService
+x1000c0s2b0-1                   | DEBUG:root:added config for SessionService
+x1000c0s2b0-1                   | INFO:root:CreateCert called
+x1000c0s2b0-1                   | DEBUG:root:added config for /redfish/v1/Managers/BMC/NetworkProtocol/HTTPS/Certificates/1
+x1000c0s2b0-1                   | INFO:root:CreateNetworkProtocol called
+x1000c0s2b0-1                   | DEBUG:root:added config for BMC/NetworkProtocol
+x1000c0s2b0-1                   |  * Redfish endpoint at localhost:443
+x1000c0s2b0-1                   | EX425
+x1000c0s2b0-1                   |  * Use HTTPS
+x1000c0s2b0-1                   |  * Running in Redfish mode
+x1000c0s2b0-1                   |  * Serving Flask app 'g' (lazy loading)
+x1000c0s2b0-1                   |  * Environment: production
+x1000c0s2b0-1                   |    WARNING: This is a development server. Do not use it in a production deployment.
+x1000c0s2b0-1                   |    Use a production WSGI server instead.
+x1000c0s2b0-1                   |  * Debug mode: off
+x1000c0s2b0-1                   | INFO:werkzeug: * Running on all addresses (0.0.0.0)
+cray-hms-hmcollector-poll-1     | {"level":"info","ts":1797236666.2222662,"msg":"Extended logging config","modes":"","xnames":"","supported modes":["errors"]}
+cray-hms-hmcollector-poll-1     | {"level":"info","ts":1797236666.2222972,"msg":"Service/Instance name:","":"3327ff521d54"}
+cray-hms-hmcollector-poll-1     | {"level":"info","ts":1797236666.2223265,"msg":"hmcollector starting...","logLevel":"info"}
+cray-hms-hmcollector-poll-1     | {"level":"info","ts":1797236666.2224538,"msg":"All RF threads paused."}
+cray-hms-hmcollector-poll-1     | {"level":"info","ts":1797236666.2224584,"msg":"Creating Redfish HTTP client without CA trust bundle."}
+cray-hms-hmcollector-poll-1     | {"level":"info","ts":1797236666.2224696,"msg":"Redfish HTTP client pair creation succeeded."}
+cray-hms-hmcollector-poll-1     | {"level":"warn","ts":1797236666.222472,"msg":"No CA bundle URI specified, not watching for CA changes."}
+cray-hms-hmcollector-poll-1     | {"level":"info","ts":1797236666.2224798,"msg":"REST collection endpoint enabled."}
+cray-hms-hmcollector-poll-1     | {"level":"info","ts":1797236666.2224824,"msg":"Starting rest server."}
+cray-hms-hmcollector-poll-1     | {"level":"info","ts":1797236666.2225227,"msg":"REST server started.","portStr":"80"}
+cray-hms-hmcollector-poll-1     | time="2026-12-14T08:24:26Z" level=warning msg="CA URI is empty, creating non-cert validated HTTPS transport."
+cray-hms-hmcollector-poll-1     | time="2026-12-14T08:24:26Z" level=warning msg="CA URI is empty, creating non-cert validated HTTPS transport."
+cray-hms-hmcollector-poll-1     | {"level":"info","ts":1797236666.223319,"msg":"Connecting to Vault...","vaultAddr":"http://vault:8200"}
+cray-hms-hmcollector-poll-1     | {"level":"info","ts":1797236667.5930018,"msg":"Connected to Vault.","vaultAddr":"http://vault:8200"}
+cray-hms-hmcollector-poll-1     | {"level":"info","ts":1797236667.5930636,"msg":"Connecting to Kafka broker...","BrokerAddress":"cray-shared-kafka:9092"}
+x1000c0s7b0-1                   | DEBUG:root:set_auth_from_env called
+x1000c0s7b0-1                   | DEBUG:root:set_users called
+cray-hms-hmcollector-poll-1     | {"level":"info","ts":1797236667.600894,"msg":"Connected to Kafka broker.","broker":"Broker Address: cray-shared-kafka:9092, Topics: [cray-dmtf-resource-event]"}
+x1000c0s7b0-1                   | DEBUG:root:Using accounts from env
+x1000c0s7b0-1                   | INFO:root:Mockup folder
+x1000c0s7b0-1                   | INFO:root:Init ResourceDictionary.
+x1000c0s7b0-1                   | INFO:root:Generic init called for type, EX425
+x1000c0s7b0-1                   | INFO:root:CreatePower put called
+x1000c0s7b0-1                   | DEBUG:root:added config for Node1/Controls/NodePowerLimit
+x1000c0s7b0-1                   | INFO:root:CreatePower put called
+x1000c0s7b0-1                   | DEBUG:root:added config for Node0/Controls/NodePowerLimit
+x1000c0s7b0-1                   | INFO:root:Detected power limit schema is HPE Cray EX
+x1000c0s7b0-1                   | INFO:root:CreateComputerSystem called
+x1000c0s7b0-1                   | DEBUG:root:added config for Systems/Node0
+x1000c0s7b0-1                   | INFO:root:CreateComputerSystem called
+x1000c0s7b0-1                   | DEBUG:root:added config for Systems/Node1
+x1000c0s7b0-1                   | INFO:root:CreateManager called
+x1000c0s7b0-1                   | DEBUG:root:added config for Manager/BMC
+x1000c0s7b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s7b0-1                   | DEBUG:root:added config for Node1.HPCNet0
+x1000c0s4b1-1                   | INFO:root:Starting update thread
+x1000c0s4b1-1                   | INFO:root:AUTH_CONFIG=root:0EGQWOpUbL:Administrator
+x1000c0s4b1-1                   | DEBUG:root:set_auth_from_env called
+x1000c0s4b1-1                   | DEBUG:root:set_users called
+x1000c0s4b1-1                   | DEBUG:root:Using accounts from env
+x1000c0s4b1-1                   | INFO:root:Mockup folder
+x1000c0s4b1-1                   | INFO:root:Init ResourceDictionary.
+x1000c0s4b1-1                   | INFO:root:Generic init called for type, EX425
+x1000c0s4b1-1                   | INFO:root:CreatePower put called
+x1000c0s4b1-1                   | DEBUG:root:added config for Node1/Controls/NodePowerLimit
+x1000c0s4b1-1                   | INFO:root:CreatePower put called
+x1000c0s4b1-1                   | DEBUG:root:added config for Node0/Controls/NodePowerLimit
+x1000c0s4b1-1                   | INFO:root:Detected power limit schema is HPE Cray EX
+x1000c0s4b1-1                   | INFO:root:CreateComputerSystem called
+x1000c0s4b1-1                   | DEBUG:root:added config for Systems/Node0
+x1000c0s4b1-1                   | INFO:root:CreateComputerSystem called
+x1000c0s4b1-1                   | DEBUG:root:added config for Systems/Node1
+x1000c0s4b1-1                   | INFO:root:CreateManager called
+x1000c0s4b1-1                   | DEBUG:root:added config for Manager/BMC
+x1000c0s4b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s4b1-1                   | DEBUG:root:added config for Node1.HPCNet0
+x1000c0s4b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s4b1-1                   | DEBUG:root:added config for BMC
+x1000c0s4b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s4b1-1                   | DEBUG:root:added config for Node1.ManagementEthernet
+x1000c0s4b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s4b1-1                   | DEBUG:root:added config for FPGA0
+x1000c0s4b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s4b1-1                   | DEBUG:root:added config for Node0.HPCNet0
+x1000c0s4b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s4b1-1                   | DEBUG:root:added config for Node1.BIOS
+x1000c0s4b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s4b1-1                   | DEBUG:root:added config for Bootloader
+x1000c0s4b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s4b1-1                   | DEBUG:root:added config for Node0.BIOS
+x1000c0s4b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s4b1-1                   | DEBUG:root:added config for FPGA1
+x1000c0s4b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s4b1-1                   | DEBUG:root:added config for Recovery
+x1000c0s4b1-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s4b1-1                   | DEBUG:root:added config for Node0.ManagementEthernet
+x1000c0s4b1-1                   | INFO:root:CreateEventService put called
+x1000c0s4b1-1                   | INFO:root:Using HPE Cray EX redfish event schema
+x1000c0s4b1-1                   | INFO:root:Using HPE Cray EX redfish event schema
+x1000c0s4b1-1                   | DEBUG:root:added config for AccountService/2 - operator
+x1000c0s4b1-1                   | DEBUG:root:added config for AccountService/3 - guest
+x1000c0s4b1-1                   | DEBUG:root:added config for AccountService/1 - root
+x1000c0s4b1-1                   | DEBUG:root:added config for AccountService
+x1000c0s4b1-1                   | DEBUG:root:added config for SessionService
+x1000c0s4b1-1                   | INFO:root:CreateCert called
+x1000c0s4b1-1                   | DEBUG:root:added config for /redfish/v1/Managers/BMC/NetworkProtocol/HTTPS/Certificates/1
+x1000c0s4b1-1                   | INFO:root:CreateNetworkProtocol called
+x1000c0s4b1-1                   | DEBUG:root:added config for BMC/NetworkProtocol
+x1000c0s4b1-1                   |  * Redfish endpoint at localhost:443
+x1000c0s4b1-1                   | EX425
+x1000c0s4b1-1                   |  * Use HTTPS
+x1000c0s4b1-1                   |  * Running in Redfish mode
+x1000c0s4b1-1                   |  * Serving Flask app 'g' (lazy loading)
+x1000c0s4b1-1                   |  * Environment: production
+x1000c0s4b1-1                   |    WARNING: This is a development server. Do not use it in a production deployment.
+x1000c0s4b1-1                   |    Use a production WSGI server instead.
+x1000c0s4b1-1                   |  * Debug mode: off
+x1000c0s4b1-1                   | INFO:werkzeug: * Running on all addresses (0.0.0.0)
+x1000c0s4b1-1                   |    WARNING: This is a development server. Do not use it in a production deployment.
+x1000c0s4b1-1                   |  * Running on https://127.0.0.1:443
+x1000c0s4b1-1                   |  * Running on https://172.18.0.13:443 (Press CTRL+C to quit)
+x1000c0s7b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s7b0-1                   | DEBUG:root:added config for BMC
+x1000c0s7b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s7b0-1                   | DEBUG:root:added config for Node1.ManagementEthernet
+x1000c0s7b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s7b0-1                   | DEBUG:root:added config for FPGA0
+x1000c0s7b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s7b0-1                   | DEBUG:root:added config for Node0.HPCNet0
+x1000c0s7b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s7b0-1                   | DEBUG:root:added config for Node1.BIOS
+x1000c0s7b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s7b0-1                   | DEBUG:root:added config for Bootloader
+x1000c0s7b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s7b0-1                   | DEBUG:root:added config for Node0.BIOS
+x1000c0s7b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s7b0-1                   | DEBUG:root:added config for FPGA1
+x1000c0s7b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s7b0-1                   | DEBUG:root:added config for Recovery
+x1000c0s7b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s7b0-1                   | DEBUG:root:added config for Node0.ManagementEthernet
+x1000c0s7b0-1                   | INFO:root:CreateEventService put called
+x1000c0s7b0-1                   | INFO:root:Using HPE Cray EX redfish event schema
+x1000c0s7b0-1                   | INFO:root:Using HPE Cray EX redfish event schema
+x1000c0s7b0-1                   | DEBUG:root:added config for AccountService/2 - operator
+x1000c0s7b0-1                   | DEBUG:root:added config for AccountService/3 - guest
+x1000c0s7b0-1                   | DEBUG:root:added config for AccountService/1 - root
+x1000c0s7b0-1                   | DEBUG:root:added config for AccountService
+x1000c0s7b0-1                   | DEBUG:root:added config for SessionService
+x1000c0s7b0-1                   | INFO:root:CreateCert called
+x1000c0s7b0-1                   | DEBUG:root:added config for /redfish/v1/Managers/BMC/NetworkProtocol/HTTPS/Certificates/1
+x1000c0s7b0-1                   | INFO:root:CreateNetworkProtocol called
+x1000c0s7b0-1                   | DEBUG:root:added config for BMC/NetworkProtocol
+x1000c0s7b0-1                   |  * Redfish endpoint at localhost:443
+x1000c0s7b0-1                   | EX425
+x1000c0s7b0-1                   |  * Use HTTPS
+x1000c0s7b0-1                   |  * Running in Redfish mode
+x1000c0s7b0-1                   |  * Serving Flask app 'g' (lazy loading)
+x1000c0s7b0-1                   |  * Environment: production
+x1000c0s7b0-1                   |    WARNING: This is a development server. Do not use it in a production deployment.
+x1000c0s7b0-1                   |    Use a production WSGI server instead.
+x1000c0s7b0-1                   |  * Debug mode: off
+x1000c0s7b0-1                   | INFO:werkzeug: * Running on all addresses (0.0.0.0)
+x1000c0s7b0-1                   |    WARNING: This is a development server. Do not use it in a production deployment.
+x1000c0s7b0-1                   |  * Running on https://127.0.0.1:443
+x1000c0s7b0-1                   |  * Running on https://172.18.0.9:443 (Press CTRL+C to quit)
+api-gateway-1                   | /docker-entrypoint.sh: Looking for shell scripts in /docker-entrypoint.d/
+api-gateway-1                   | /docker-entrypoint.sh: Launching /docker-entrypoint.d/10-listen-on-ipv6-by-default.sh
+api-gateway-1                   | 10-listen-on-ipv6-by-default.sh: info: Getting the checksum of /etc/nginx/conf.d/default.conf
+api-gateway-1                   | 10-listen-on-ipv6-by-default.sh: info: /etc/nginx/conf.d/default.conf differs from the packaged version
+api-gateway-1                   | /docker-entrypoint.sh: Sourcing /docker-entrypoint.d/15-local-resolvers.envsh
+api-gateway-1                   | /docker-entrypoint.sh: Launching /docker-entrypoint.d/20-envsubst-on-templates.sh
+api-gateway-1                   | /docker-entrypoint.sh: Launching /docker-entrypoint.d/30-tune-worker-processes.sh
+api-gateway-1                   | /docker-entrypoint.sh: Configuration complete; ready for start up
+s3-1                            | INFO: WARNING: MINIO_ACCESS_KEY and MINIO_SECRET_KEY are deprecated.
+s3-1                            |          Please use MINIO_ROOT_USER and MINIO_ROOT_PASSWORD
+s3-1                            | INFO: Formatting 1st pool, 1 set(s), 1 drives per set.
+s3-1                            | INFO: WARNING: Host local has more than 0 drives of set. A host failure will result in data becoming unavailable.
+s3-1                            | MinIO Object Storage Server
+s3-1                            | Copyright: 2015-2026 MinIO, Inc.
+s3-1                            | License: GNU AGPLv3 - https://www.gnu.org/licenses/agpl-3.0.html
+s3-1                            | Version: RELEASE.2025-09-07T16-13-09Z (go1.24.6 linux/amd64)
+s3-1                            | 
+s3-1                            | API: http://172.19.0.2:9000  http://127.0.0.1:9000 
+s3-1                            | WebUI: http://172.19.0.2:42381 http://127.0.0.1:42381  
+s3-1                            | 
+s3-1                            | Docs: https://docs.min.io
+cray-bss-1                      | 2026/12/14 08:24:26 Service bss started
+cray-bss-1                      | 2026/12/14 08:24:26         httpListen:           :27778
+cray-bss-1                      | 2026/12/14 08:24:26         hsmBase:              http://cray-smd:27779
+cray-bss-1                      | 2026/12/14 08:24:26         nfdBase:              http://cray-hmnfd:28600
+cray-bss-1                      | 2026/12/14 08:24:26         datastoreBase         http://cray-bss-etcd:2379
+cray-bss-1                      | 2026/12/14 08:24:26         debugFlag:            false
+cray-bss-1                      | 2026/12/14 08:24:26         cacheEvictionTimeout: 600
+cray-bss-1                      | 2026/12/14 08:24:26         globalDataTimeout:    1
+cray-bss-1                      | 2026/12/14 08:24:26         retryDelay:           30
+cray-bss-1                      | 2026/12/14 08:24:26         hsmRetrievalDelay:    10
+cray-bss-1                      | 2026/12/14 08:24:26         spireServiceURL:      https://spire-tokens.spire:54440
+cray-bss-1                      | 2026/12/14 08:24:26         advertiseAddress:     http://0.0.0.0:8888
+cray-bss-1                      | 2026/12/14 08:24:26 Accessing state manager via http://cray-smd:27779/hsm/v2
+cray-bss-1                      | 2026/12/14 08:24:26 Notification endpoint: http://bss:27778/boot/v1/scn
+cray-bss-1                      | 2026/12/14 08:24:26 Attempting connection to ETCD (attempt  1 )
+cray-bss-1                      | 2026/12/14 08:24:26 KV service initialized connecting to http://cray-bss-etcd:2379
+cray-bss-1                      | 2026/12/14 08:24:26 WARNING: insecure https connection to spire token service
+x1000c0s1b0-1                   | INFO:root:Starting update thread
+x1000c0s1b0-1                   | INFO:root:AUTH_CONFIG=root:0EGQWOpUbL:Administrator
+x1000c0s1b0-1                   | DEBUG:root:set_auth_from_env called
+x1000c0s1b0-1                   | DEBUG:root:set_users called
+x1000c0s1b0-1                   | DEBUG:root:Using accounts from env
+x1000c0s1b0-1                   | INFO:root:Mockup folder
+x1000c0s1b0-1                   | INFO:root:Init ResourceDictionary.
+x1000c0s1b0-1                   | INFO:root:Generic init called for type, EX425
+x1000c0s1b0-1                   | INFO:root:CreatePower put called
+x1000c0s1b0-1                   | DEBUG:root:added config for Node1/Controls/NodePowerLimit
+x1000c0s1b0-1                   | INFO:root:CreatePower put called
+x1000c0s1b0-1                   | DEBUG:root:added config for Node0/Controls/NodePowerLimit
+x1000c0s1b0-1                   | INFO:root:Detected power limit schema is HPE Cray EX
+x1000c0s1b0-1                   | INFO:root:CreateComputerSystem called
+x1000c0s1b0-1                   | DEBUG:root:added config for Systems/Node0
+x1000c0s1b0-1                   | INFO:root:CreateComputerSystem called
+x1000c0s1b0-1                   | DEBUG:root:added config for Systems/Node1
+x1000c0s1b0-1                   | INFO:root:CreateManager called
+x1000c0s1b0-1                   | DEBUG:root:added config for Manager/BMC
+x1000c0s1b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s1b0-1                   | DEBUG:root:added config for Node1.HPCNet0
+x1000c0s1b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s1b0-1                   | DEBUG:root:added config for BMC
+x1000c0s1b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s1b0-1                   | DEBUG:root:added config for Node1.ManagementEthernet
+x1000c0s1b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s1b0-1                   | DEBUG:root:added config for FPGA0
+x1000c0s1b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s1b0-1                   | DEBUG:root:added config for Node0.HPCNet0
+x1000c0s1b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s1b0-1                   | DEBUG:root:added config for Node1.BIOS
+x1000c0s1b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s1b0-1                   | DEBUG:root:added config for Bootloader
+x1000c0s1b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s1b0-1                   | DEBUG:root:added config for Node0.BIOS
+x1000c0s1b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s1b0-1                   | DEBUG:root:added config for FPGA1
+x1000c0s1b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s1b0-1                   | DEBUG:root:added config for Recovery
+x1000c0s1b0-1                   | INFO:root:CreateFirmwareTarget put called
+x1000c0s1b0-1                   | DEBUG:root:added config for Node0.ManagementEthernet
+x1000c0s1b0-1                   | INFO:root:CreateEventService put called
+x1000c0s1b0-1                   | INFO:root:Using HPE Cray EX redfish event schema
+x1000c0s1b0-1                   | INFO:root:Using HPE Cray EX redfish event schema
+x1000c0s1b0-1                   | DEBUG:root:added config for AccountService/2 - operator
+x1000c0s1b0-1                   | DEBUG:root:added config for AccountService/3 - guest
+x1000c0s1b0-1                   | DEBUG:root:added config for AccountService/1 - root
+x1000c0s1b0-1                   | DEBUG:root:added config for AccountService
+x1000c0s1b0-1                   | DEBUG:root:added config for SessionService
+x1000c0s1b0-1                   | INFO:root:CreateCert called
+x1000c0s1b0-1                   | DEBUG:root:added config for /redfish/v1/Managers/BMC/NetworkProtocol/HTTPS/Certificates/1
+x1000c0s1b0-1                   | INFO:root:CreateNetworkProtocol called
+x1000c0s1b0-1                   | DEBUG:root:added config for BMC/NetworkProtocol
+x1000c0s1b0-1                   |  * Redfish endpoint at localhost:443
+x1000c0s1b0-1                   | EX425
+x1000c0s1b0-1                   |  * Use HTTPS
+x1000c0s1b0-1                   |  * Running in Redfish mode
+x1000c0s1b0-1                   |  * Serving Flask app 'g' (lazy loading)
+x1000c0s1b0-1                   |  * Environment: production
+x1000c0s1b0-1                   |    WARNING: This is a development server. Do not use it in a production deployment.
+x1000c0s1b0-1                   |    Use a production WSGI server instead.
+x1000c0s1b0-1                   |  * Debug mode: off
+x1000c0s1b0-1                   | INFO:werkzeug: * Running on all addresses (0.0.0.0)
+x1000c0s1b0-1                   |    WARNING: This is a development server. Do not use it in a production deployment.
+x1000c0s1b0-1                   |  * Running on https://127.0.0.1:443
+x1000c0s1b0-1                   |  * Running on https://172.18.0.11:443 (Press CTRL+C to quit)
+x1000c0s2b0-1                   |    WARNING: This is a development server. Do not use it in a production deployment.
+x1000c0s2b0-1                   |  * Running on https://127.0.0.1:443
+x1000c0s2b0-1                   |  * Running on https://172.18.0.10:443 (Press CTRL+C to quit)

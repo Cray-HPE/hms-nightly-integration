@@ -1,0 +1,111 @@
+body:
+  Arch:
+  - X86
+  - ARM
+  - UNKNOWN
+  - Other
+  Class:
+  - Mountain
+  - Hill
+  - River
+  Flag:
+  - Unknown
+  - OK
+  - Warning
+  - Warning
+  - Alert
+  - Locked
+  NetType:
+  - Sling
+  - Infiniband
+  - Ethernet
+  - OEM
+  - None
+  Role:
+  - Management
+  - Compute
+  - Service
+  - System
+  - Application
+  - Storage
+  State:
+  - 'On'
+  - Standby
+  - Halt
+  - Ready
+  - Unknown
+  - Empty
+  - Populated
+  - 'Off'
+  SubRole:
+  - Worker
+  - Storage
+  - UAN
+  - Gateway
+  - LNETRouter
+  - Visualization
+  - UserDefined
+  - Master
+  Type:
+  - MgmtHLSwitchEnclosure
+  - MgmtHLSwitch
+  - Partition
+  - CabinetPDUOutlet
+  - CabinetBMC
+  - CMMRectifier
+  - NodeFpga
+  - NodeEnclosure
+  - HSNBoard
+  - RouterTORFpga
+  - AllSvc
+  - AllComp
+  - CDU
+  - CabinetPDUController
+  - CEC
+  - ComputeModule
+  - NodeBMC
+  - RouterTOR
+  - RouterBMCNic
+  - HSNConnectorPort
+  - MgmtSwitchConnector
+  - All
+  - NodeBMCNic
+  - NodeEnclosurePowerSupply
+  - VirtualNode
+  - NodeNic
+  - RouterModule
+  - RouterPowerConnector
+  - HSNAsic
+  - SMSBox
+  - CabinetCDU
+  - Cabinet
+  - NodePowerConnector
+  - NodeAccel
+  - HSNLink
+  - INVALID
+  - ChassisBMC
+  - ChassisBMCNic
+  - Node
+  - NodeHsnNic
+  - Memory
+  - RouterFpga
+  - HSNConnector
+  - System
+  - CDUMgmtSwitch
+  - CabinetPDUPowerConnector
+  - Chassis
+  - Drive
+  - NodeAccelRiser
+  - Processor
+  - RouterBMC
+  - CabinetPDU
+  - CabinetPDUNic
+  - CMMFpga
+  - StorageGroup
+  - MgmtSwitch
+headers:
+  Content-Length: '1221'
+  Content-Type: application/json
+  Date: Sat, 19 Dec 2026 08:18:06 GMT
+redirect_query_params: {}
+status_code: 200

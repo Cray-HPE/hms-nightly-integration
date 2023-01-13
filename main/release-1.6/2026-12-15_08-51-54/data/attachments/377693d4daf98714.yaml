@@ -1,0 +1,26 @@
+body:
+  automaticExpirationTime: '2026-12-16T08:25:42.935842067Z'
+  createTime: '2026-12-15T08:25:42.935842027Z'
+  operation: 'On'
+  taskCounts:
+    failed: 0
+    in-progress: 0
+    new: 0
+    succeeded: 2
+    total: 2
+    un-supported: 0
+  tasks:
+  - taskStatus: succeeded
+    taskStatusDescription: Component already in desired state
+    xname: x1000c0s0b0n0
+  - taskStatus: succeeded
+    taskStatusDescription: Component already in desired state
+    xname: x1000c0s0b0n1
+  transitionID: 01ece548-0f03-46fc-a6c0-f1acf56e3624
+  transitionStatus: completed
+headers:
+  Content-Length: '533'
+  Content-Type: application/json
+  Date: Tue, 15 Dec 2026 08:25:43 GMT
+redirect_query_params: {}
+status_code: 200
